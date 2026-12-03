@@ -1,7 +1,7 @@
 {
  "_meta": {
-  "updated": "2026-12-03T09:35:12+00:00",
-  "updated_human": "03/12/2026 09:35 UTC",
+  "updated": "2026-12-03T09:50:11+00:00",
+  "updated_human": "03/12/2026 09:50 UTC",
   "count": 49,
   "diagnostic": {
    "brvm_officiel": "OK (https://www.brvm.org/fr/cours-actions/0, 48 titres)",
@@ -14,7 +14,7 @@
   }
  },
  "ABJC": {
-  "actuel": 2550.0,
+  "actuel": 2585.0,
   "veille": 2550,
   "date": "2026-12-03",
   "source": "brvm.org"
@@ -32,8 +32,8 @@
   "source": "brvm.org"
  },
  "BICC": {
-  "actuel": 30605.0,
-  "veille": 30605,
+  "actuel": 30970.0,
+  "veille": 30606,
   "date": "2026-12-03",
   "source": "brvm.org"
  },
@@ -74,7 +74,7 @@
   "source": "brvm.org"
  },
  "BOAS": {
-  "actuel": 7745.0,
+  "actuel": 7760.0,
   "veille": 7745,
   "date": "2026-12-03",
   "source": "brvm.org"
@@ -92,7 +92,7 @@
   "source": "brvm.org"
  },
  "CFAC": {
-  "actuel": 1130.0,
+  "actuel": 1150.0,
   "veille": 1130,
   "date": "2026-12-03",
   "source": "brvm.org"
@@ -116,7 +116,7 @@
   "source": "brvm.org"
  },
  "FTSC": {
-  "actuel": 1430.0,
+  "actuel": 1450.0,
   "veille": 1430,
   "date": "2026-12-03",
   "source": "brvm.org"
@@ -134,7 +134,7 @@
   "source": "brvm.org"
  },
  "NSBC": {
-  "actuel": 16495.0,
+  "actuel": 16500.0,
   "veille": 16495,
   "date": "2026-12-03",
   "source": "brvm.org"
@@ -176,7 +176,7 @@
   "source": "brvm.org"
  },
  "SAFC": {
-  "actuel": 3630.0,
+  "actuel": 3635.0,
   "veille": 3630,
   "date": "2026-12-03",
   "source": "brvm.org"
@@ -194,7 +194,7 @@
   "source": "brvm.org"
  },
  "SDSC": {
-  "actuel": 2500.0,
+  "actuel": 2550.0,
   "veille": 2500,
   "date": "2026-12-03",
   "source": "brvm.org"
@@ -206,8 +206,8 @@
   "source": "brvm.org"
  },
  "SGBC": {
-  "actuel": 36615.0,
-  "veille": 36615,
+  "actuel": 36950.0,
+  "veille": 36617,
   "date": "2026-12-03",
   "source": "brvm.org"
  },
@@ -218,7 +218,7 @@
   "source": "brvm.org"
  },
  "SIBC": {
-  "actuel": 7490.0,
+  "actuel": 7500.0,
   "veille": 7490,
   "date": "2026-12-03",
   "source": "brvm.org"
@@ -248,7 +248,7 @@
   "source": "brvm.org"
  },
  "SNTS": {
-  "actuel": 3950.0,
+  "actuel": 4020.0,
   "veille": 3950,
   "date": "2026-12-03",
   "source": "brvm.org"
@@ -302,8 +302,8 @@
   "source": "brvm.org"
  },
  "SGBCI": {
-  "actuel": 36615.0,
-  "veille": 36615,
+  "actuel": 36950.0,
+  "veille": 36617,
   "date": "2026-12-03",
   "source": "brvm.org"
  },
@@ -329,7 +329,7 @@
     "2026-11-30": 2545.0,
     "2026-12-01": 2590.0,
     "2026-12-02": 2550.0,
-    "2026-12-03": 2550.0
+    "2026-12-03": 2585.0
    },
    "BICB": {
     "2026-11-06": 8100.0,
@@ -373,7 +373,7 @@
     "2026-11-30": 28000.0,
     "2026-12-01": 28500.0,
     "2026-12-02": 30605.0,
-    "2026-12-03": 30605.0
+    "2026-12-03": 30970.0
    },
    "BNBC": {
     "2026-11-06": 1895.0,
@@ -527,7 +527,7 @@
     "2026-11-30": 7500.0,
     "2026-12-01": 7615.0,
     "2026-12-02": 7745.0,
-    "2026-12-03": 7745.0
+    "2026-12-03": 7760.0
    },
    "CABC": {
     "2026-11-06": 2790.0,
@@ -593,7 +593,7 @@
     "2026-11-30": 1160.0,
     "2026-12-01": 1140.0,
     "2026-12-02": 1130.0,
-    "2026-12-03": 1130.0
+    "2026-12-03": 1150.0
    },
    "CIEC": {
     "2026-11-06": 5200.0,
@@ -681,7 +681,7 @@
     "2026-11-30": 1350.0,
     "2026-12-01": 1350.0,
     "2026-12-02": 1430.0,
-    "2026-12-03": 1430.0
+    "2026-12-03": 1450.0
    },
    "LNBB": {
     "2026-11-06": 3935.0,
@@ -747,7 +747,7 @@
     "2026-11-30": 15000.0,
     "2026-12-01": 15950.0,
     "2026-12-02": 16495.0,
-    "2026-12-03": 16495.0
+    "2026-12-03": 16500.0
    },
    "NTLC": {
     "2026-11-06": 13150.0,
@@ -901,7 +901,7 @@
     "2026-11-30": 3300.0,
     "2026-12-01": 3545.0,
     "2026-12-02": 3630.0,
-    "2026-12-03": 3630.0
+    "2026-12-03": 3635.0
    },
    "SCRC": {
     "2026-11-06": 1720.0,
@@ -967,7 +967,7 @@
     "2026-11-30": 2725.0,
     "2026-12-01": 2530.0,
     "2026-12-02": 2500.0,
-    "2026-12-03": 2500.0
+    "2026-12-03": 2550.0
    },
    "SEMC": {
     "2026-11-06": 1495.0,
@@ -1011,7 +1011,7 @@
     "2026-11-30": 36000.0,
     "2026-12-01": 37000.0,
     "2026-12-02": 36615.0,
-    "2026-12-03": 36615.0
+    "2026-12-03": 36950.0
    },
    "SHEC": {
     "2026-11-06": 2200.0,
@@ -1055,7 +1055,7 @@
     "2026-11-30": 7200.0,
     "2026-12-01": 7420.0,
     "2026-12-02": 7490.0,
-    "2026-12-03": 7490.0
+    "2026-12-03": 7500.0
    },
    "SICC": {
     "2026-11-06": 8400.0,
@@ -1165,7 +1165,7 @@
     "2026-11-30": 3600.0,
     "2026-12-01": 3680.0,
     "2026-12-02": 3950.0,
-    "2026-12-03": 3950.0
+    "2026-12-03": 4020.0
    },
    "SOGC": {
     "2026-11-06": 7650.0,
@@ -2011,13 +2011,13 @@
    {
     "date": "2026-06-30",
     "societe": "UNIWAX CI",
-    "titre": "UNIWAX CI : Formulaire de vote par correspondance - Assemblée Générale Ordinaire",
+    "titre": "UNIWAX CI : Avis de convocation et Projet de résolution - Assemblée Générale Ordinaire",
     "type": "ago"
    },
    {
     "date": "2026-06-30",
     "societe": "UNIWAX CI",
-    "titre": "UNIWAX CI : Avis de convocation et Projet de résolution - Assemblée Générale Ordinaire",
+    "titre": "UNIWAX CI : Formulaire de vote par correspondance - Assemblée Générale Ordinaire",
     "type": "ago"
    },
    {
@@ -2695,13 +2695,13 @@
   {
    "date": "2026-06-30",
    "societe": "UNIWAX CI",
-   "titre": "UNIWAX CI : Formulaire de vote par correspondance - Assemblée Générale Ordinaire",
+   "titre": "UNIWAX CI : Avis de convocation et Projet de résolution - Assemblée Générale Ordinaire",
    "type": "ago"
   },
   {
    "date": "2026-06-30",
    "societe": "UNIWAX CI",
-   "titre": "UNIWAX CI : Avis de convocation et Projet de résolution - Assemblée Générale Ordinaire",
+   "titre": "UNIWAX CI : Formulaire de vote par correspondance - Assemblée Générale Ordinaire",
    "type": "ago"
   },
   {
