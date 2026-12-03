@@ -1,7 +1,7 @@
 {
  "_meta": {
-  "updated": "2026-12-03T11:05:15+00:00",
-  "updated_human": "03/12/2026 11:05 UTC",
+  "updated": "2026-12-03T11:20:12+00:00",
+  "updated_human": "03/12/2026 11:20 UTC",
   "count": 49,
   "diagnostic": {
    "brvm_officiel": "OK (https://www.brvm.org/fr/cours-actions/0, 48 titres)",
@@ -14,19 +14,19 @@
   }
  },
  "ABJC": {
-  "actuel": 2585.0,
+  "actuel": 2590.0,
   "veille": 2550,
   "date": "2026-12-03",
   "source": "brvm.org"
  },
  "BBGC": {
-  "actuel": 8405.0,
+  "actuel": 8425.0,
   "veille": 8450,
   "date": "2026-12-03",
   "source": "brvm.org"
  },
  "BICB": {
-  "actuel": 7795.0,
+  "actuel": 7750.0,
   "veille": 7595,
   "date": "2026-12-03",
   "source": "brvm.org"
@@ -38,7 +38,7 @@
   "source": "brvm.org"
  },
  "BNBC": {
-  "actuel": 1900.0,
+  "actuel": 1895.0,
   "veille": 1895,
   "date": "2026-12-03",
   "source": "brvm.org"
@@ -50,19 +50,19 @@
   "source": "brvm.org"
  },
  "BOABF": {
-  "actuel": 7590.0,
+  "actuel": 7595.0,
   "veille": 7595,
   "date": "2026-12-03",
   "source": "brvm.org"
  },
  "BOAC": {
-  "actuel": 11400.0,
+  "actuel": 11450.0,
   "veille": 11395,
   "date": "2026-12-03",
   "source": "brvm.org"
  },
  "BOAM": {
-  "actuel": 5695.0,
+  "actuel": 5650.0,
   "veille": 5555,
   "date": "2026-12-03",
   "source": "brvm.org"
@@ -86,7 +86,7 @@
   "source": "brvm.org"
  },
  "CBIBF": {
-  "actuel": 31700.0,
+  "actuel": 31000.0,
   "veille": 29816,
   "date": "2026-12-03",
   "source": "brvm.org"
@@ -98,7 +98,7 @@
   "source": "brvm.org"
  },
  "CIEC": {
-  "actuel": 4500.0,
+  "actuel": 4495.0,
   "veille": 4350,
   "date": "2026-12-03",
   "source": "brvm.org"
@@ -110,7 +110,7 @@
   "source": "brvm.org"
  },
  "ETIT": {
-  "actuel": 50.0,
+  "actuel": 49.0,
   "veille": 50,
   "date": "2026-12-03",
   "source": "brvm.org"
@@ -122,7 +122,7 @@
   "source": "brvm.org"
  },
  "LNBB": {
-  "actuel": 3810.0,
+  "actuel": 3840.0,
   "veille": 3655,
   "date": "2026-12-03",
   "source": "brvm.org"
@@ -134,13 +134,13 @@
   "source": "brvm.org"
  },
  "NSBC": {
-  "actuel": 16520.0,
+  "actuel": 16525.0,
   "veille": 16495,
   "date": "2026-12-03",
   "source": "brvm.org"
  },
  "NTLC": {
-  "actuel": 12800.0,
+  "actuel": 12750.0,
   "veille": 12800,
   "date": "2026-12-03",
   "source": "brvm.org"
@@ -152,8 +152,8 @@
   "source": "brvm.org"
  },
  "ORAC": {
-  "actuel": 19000.0,
-  "veille": 18939,
+  "actuel": 18950.0,
+  "veille": 18941,
   "date": "2026-12-03",
   "source": "brvm.org"
  },
@@ -182,7 +182,7 @@
   "source": "brvm.org"
  },
  "SCRC": {
-  "actuel": 1400.0,
+  "actuel": 1395.0,
   "veille": 1395,
   "date": "2026-12-03",
   "source": "brvm.org"
@@ -206,13 +206,13 @@
   "source": "brvm.org"
  },
  "SGBC": {
-  "actuel": 37000.0,
-  "veille": 36616,
+  "actuel": 36615.0,
+  "veille": 36615,
   "date": "2026-12-03",
   "source": "brvm.org"
  },
  "SHEC": {
-  "actuel": 1945.0,
+  "actuel": 1940.0,
   "veille": 1850,
   "date": "2026-12-03",
   "source": "brvm.org"
@@ -230,7 +230,7 @@
   "source": "brvm.org"
  },
  "SIVC": {
-  "actuel": 1380.0,
+  "actuel": 1385.0,
   "veille": 1315,
   "date": "2026-12-03",
   "source": "brvm.org"
@@ -242,13 +242,13 @@
   "source": "brvm.org"
  },
  "SMBC": {
-  "actuel": 17000.0,
+  "actuel": 17495.0,
   "veille": 17000,
   "date": "2026-12-03",
   "source": "brvm.org"
  },
  "SNTS": {
-  "actuel": 4050.0,
+  "actuel": 4100.0,
   "veille": 3950,
   "date": "2026-12-03",
   "source": "brvm.org"
@@ -284,7 +284,7 @@
   "source": "brvm.org"
  },
  "TTLS": {
-  "actuel": 3500.0,
+  "actuel": 3495.0,
   "veille": 3550,
   "date": "2026-12-03",
   "source": "brvm.org"
@@ -302,8 +302,8 @@
   "source": "brvm.org"
  },
  "SGBCI": {
-  "actuel": 37000.0,
-  "veille": 36616,
+  "actuel": 36615.0,
+  "veille": 36615,
   "date": "2026-12-03",
   "source": "brvm.org"
  },
@@ -329,7 +329,7 @@
     "2026-11-30": 2545.0,
     "2026-12-01": 2590.0,
     "2026-12-02": 2550.0,
-    "2026-12-03": 2585.0
+    "2026-12-03": 2590.0
    },
    "BICB": {
     "2026-11-06": 8100.0,
@@ -351,7 +351,7 @@
     "2026-11-30": 7055.0,
     "2026-12-01": 7555.0,
     "2026-12-02": 7595.0,
-    "2026-12-03": 7795.0
+    "2026-12-03": 7750.0
    },
    "BICC": {
     "2026-11-06": 32000.0,
@@ -395,7 +395,7 @@
     "2026-11-30": 1700.0,
     "2026-12-01": 1795.0,
     "2026-12-02": 1895.0,
-    "2026-12-03": 1900.0
+    "2026-12-03": 1895.0
    },
    "BOAB": {
     "2026-11-06": 9400.0,
@@ -439,7 +439,7 @@
     "2026-11-30": 7295.0,
     "2026-12-01": 7450.0,
     "2026-12-02": 7595.0,
-    "2026-12-03": 7590.0
+    "2026-12-03": 7595.0
    },
    "BOAC": {
     "2026-11-06": 11995.0,
@@ -461,7 +461,7 @@
     "2026-11-30": 10500.0,
     "2026-12-01": 11270.0,
     "2026-12-02": 11395.0,
-    "2026-12-03": 11400.0
+    "2026-12-03": 11450.0
    },
    "BOAM": {
     "2026-11-06": 5890.0,
@@ -483,7 +483,7 @@
     "2026-11-30": 5500.0,
     "2026-12-01": 5500.0,
     "2026-12-02": 5555.0,
-    "2026-12-03": 5695.0
+    "2026-12-03": 5650.0
    },
    "BOAN": {
     "2026-11-06": 5000.0,
@@ -571,7 +571,7 @@
     "2026-11-30": 25800.0,
     "2026-12-01": 27735.0,
     "2026-12-02": 29815.0,
-    "2026-12-03": 31700.0
+    "2026-12-03": 31000.0
    },
    "CFAC": {
     "2026-11-06": 1255.0,
@@ -615,7 +615,7 @@
     "2026-11-30": 4250.0,
     "2026-12-01": 4300.0,
     "2026-12-02": 4350.0,
-    "2026-12-03": 4500.0
+    "2026-12-03": 4495.0
    },
    "ECOC": {
     "2026-11-06": 16045.0,
@@ -659,7 +659,7 @@
     "2026-11-30": 50.0,
     "2026-12-01": 50.0,
     "2026-12-02": 50.0,
-    "2026-12-03": 50.0
+    "2026-12-03": 49.0
    },
    "FTSC": {
     "2026-11-06": 1715.0,
@@ -703,7 +703,7 @@
     "2026-11-30": 3845.0,
     "2026-12-01": 3850.0,
     "2026-12-02": 3655.0,
-    "2026-12-03": 3810.0
+    "2026-12-03": 3840.0
    },
    "NEIC": {
     "2026-11-06": 1850.0,
@@ -747,7 +747,7 @@
     "2026-11-30": 15000.0,
     "2026-12-01": 15950.0,
     "2026-12-02": 16495.0,
-    "2026-12-03": 16520.0
+    "2026-12-03": 16525.0
    },
    "NTLC": {
     "2026-11-06": 13150.0,
@@ -769,7 +769,7 @@
     "2026-11-30": 11850.0,
     "2026-12-01": 12500.0,
     "2026-12-02": 12800.0,
-    "2026-12-03": 12800.0
+    "2026-12-03": 12750.0
    },
    "ONTBF": {
     "2026-11-06": 3030.0,
@@ -813,7 +813,7 @@
     "2026-11-30": 18300.0,
     "2026-12-01": 18900.0,
     "2026-12-02": 18940.0,
-    "2026-12-03": 19000.0
+    "2026-12-03": 18950.0
    },
    "ORGT": {
     "2026-11-06": 2650.0,
@@ -923,7 +923,7 @@
     "2026-11-30": 1390.0,
     "2026-12-01": 1410.0,
     "2026-12-02": 1395.0,
-    "2026-12-03": 1400.0
+    "2026-12-03": 1395.0
    },
    "SDCC": {
     "2026-11-06": 12500.0,
@@ -1011,7 +1011,7 @@
     "2026-11-30": 36000.0,
     "2026-12-01": 37000.0,
     "2026-12-02": 36615.0,
-    "2026-12-03": 37000.0
+    "2026-12-03": 36615.0
    },
    "SHEC": {
     "2026-11-06": 2200.0,
@@ -1033,7 +1033,7 @@
     "2026-11-30": 1750.0,
     "2026-12-01": 1800.0,
     "2026-12-02": 1850.0,
-    "2026-12-03": 1945.0
+    "2026-12-03": 1940.0
    },
    "SIBC": {
     "2026-11-06": 8795.0,
@@ -1099,7 +1099,7 @@
     "2026-11-30": 1265.0,
     "2026-12-01": 1225.0,
     "2026-12-02": 1315.0,
-    "2026-12-03": 1380.0
+    "2026-12-03": 1385.0
    },
    "SLBC": {
     "2026-11-06": 39120.0,
@@ -1143,7 +1143,7 @@
     "2026-11-30": 16555.0,
     "2026-12-01": 17500.0,
     "2026-12-02": 17000.0,
-    "2026-12-03": 17000.0
+    "2026-12-03": 17495.0
    },
    "SNTS": {
     "2026-11-06": 4000.0,
@@ -1165,7 +1165,7 @@
     "2026-11-30": 3600.0,
     "2026-12-01": 3680.0,
     "2026-12-02": 3950.0,
-    "2026-12-03": 4050.0
+    "2026-12-03": 4100.0
    },
    "SOGC": {
     "2026-11-06": 7650.0,
@@ -1297,7 +1297,7 @@
     "2026-11-30": 3445.0,
     "2026-12-01": 3495.0,
     "2026-12-02": 3550.0,
-    "2026-12-03": 3500.0
+    "2026-12-03": 3495.0
    },
    "UNLC": {
     "2026-11-06": 47500.0,
@@ -1366,7 +1366,7 @@
     "2026-11-30": 7855.0,
     "2026-12-01": 8195.0,
     "2026-12-02": 8450.0,
-    "2026-12-03": 8405.0
+    "2026-12-03": 8425.0
    }
   },
   "derniere_notif": "2026-12-03",
@@ -1981,12 +1981,6 @@
    {
     "date": "2026-08-03",
     "societe": "BOLLORE TRANSPORT & LOGISTICS",
-    "titre": "AFRICA GLOBAL LOGISTICS CI : Avis de convocation - Assemblée Générale Mixte",
-    "type": "ago"
-   },
-   {
-    "date": "2026-08-03",
-    "societe": "BOLLORE TRANSPORT & LOGISTICS",
     "titre": "AFRICA GLOBAL LOGISTICS CI : Pouvoir - Assemblée Générale Mixte",
     "type": "ago"
    },
@@ -1994,6 +1988,12 @@
     "date": "2026-08-03",
     "societe": "BOLLORE TRANSPORT & LOGISTICS",
     "titre": "AFRICA GLOBAL LOGISTICS CI - Formulaire de vote par correspondance - Assemblée Générale Mixte",
+    "type": "ago"
+   },
+   {
+    "date": "2026-08-03",
+    "societe": "BOLLORE TRANSPORT & LOGISTICS",
+    "titre": "AFRICA GLOBAL LOGISTICS CI : Avis de convocation - Assemblée Générale Mixte",
     "type": "ago"
    },
    {
@@ -2022,14 +2022,14 @@
    },
    {
     "date": "2026-06-29",
-    "societe": "AIR LIQUIDE CI",
-    "titre": "ERIUM CI : Pouvoir - Assemblée Générale Ordinaire",
+    "societe": "LNB",
+    "titre": "LNB BN (Annule et remplace le précédent) : Avis de convocation - Assemblée Générale Ordinaire",
     "type": "ago"
    },
    {
     "date": "2026-06-29",
-    "societe": "LNB",
-    "titre": "LNB BN (Annule et remplace le précédent) : Avis de convocation - Assemblée Générale Ordinaire",
+    "societe": "AIR LIQUIDE CI",
+    "titre": "ERIUM CI : Pouvoir - Assemblée Générale Ordinaire",
     "type": "ago"
    },
    {
@@ -2665,12 +2665,6 @@
   {
    "date": "2026-08-03",
    "societe": "BOLLORE TRANSPORT & LOGISTICS",
-   "titre": "AFRICA GLOBAL LOGISTICS CI : Avis de convocation - Assemblée Générale Mixte",
-   "type": "ago"
-  },
-  {
-   "date": "2026-08-03",
-   "societe": "BOLLORE TRANSPORT & LOGISTICS",
    "titre": "AFRICA GLOBAL LOGISTICS CI : Pouvoir - Assemblée Générale Mixte",
    "type": "ago"
   },
@@ -2678,6 +2672,12 @@
    "date": "2026-08-03",
    "societe": "BOLLORE TRANSPORT & LOGISTICS",
    "titre": "AFRICA GLOBAL LOGISTICS CI - Formulaire de vote par correspondance - Assemblée Générale Mixte",
+   "type": "ago"
+  },
+  {
+   "date": "2026-08-03",
+   "societe": "BOLLORE TRANSPORT & LOGISTICS",
+   "titre": "AFRICA GLOBAL LOGISTICS CI : Avis de convocation - Assemblée Générale Mixte",
    "type": "ago"
   },
   {
@@ -2706,14 +2706,14 @@
   },
   {
    "date": "2026-06-29",
-   "societe": "AIR LIQUIDE CI",
-   "titre": "ERIUM CI : Pouvoir - Assemblée Générale Ordinaire",
+   "societe": "LNB",
+   "titre": "LNB BN (Annule et remplace le précédent) : Avis de convocation - Assemblée Générale Ordinaire",
    "type": "ago"
   },
   {
    "date": "2026-06-29",
-   "societe": "LNB",
-   "titre": "LNB BN (Annule et remplace le précédent) : Avis de convocation - Assemblée Générale Ordinaire",
+   "societe": "AIR LIQUIDE CI",
+   "titre": "ERIUM CI : Pouvoir - Assemblée Générale Ordinaire",
    "type": "ago"
   },
   {
