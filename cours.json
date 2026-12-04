@@ -1,7 +1,7 @@
 {
  "_meta": {
-  "updated": "2026-12-04T07:20:34+00:00",
-  "updated_human": "04/12/2026 07:20 UTC",
+  "updated": "2026-12-04T09:05:12+00:00",
+  "updated_human": "04/12/2026 09:05 UTC",
   "count": 49,
   "diagnostic": {
    "brvm_officiel": "OK (https://www.brvm.org/fr/cours-actions/0, 48 titres)",
@@ -9,49 +9,49 @@
    "alertes_perso": "aucun seuil franchi",
    "resultat": "49 titres",
    "dates_couvertes": "2026-12-04 -> 2026-12-04",
-   "indice_composite": "480.43 (https://www.brvm.org/fr/indices/0)",
+   "indice_composite": "485.62 (https://www.brvm.org/fr/indices/0)",
    "annonces": "72 annonce(s)"
   }
  },
  "ABJC": {
   "actuel": 2590.0,
-  "veille": 2550,
+  "veille": 2590,
   "date": "2026-12-04",
   "source": "brvm.org"
  },
  "BBGC": {
   "actuel": 8400.0,
-  "veille": 8450,
+  "veille": 8400,
   "date": "2026-12-04",
   "source": "brvm.org"
  },
  "BICB": {
   "actuel": 7600.0,
-  "veille": 7595,
+  "veille": 7600,
   "date": "2026-12-04",
   "source": "brvm.org"
  },
  "BICC": {
   "actuel": 29800.0,
-  "veille": 30605,
+  "veille": 29800,
   "date": "2026-12-04",
   "source": "brvm.org"
  },
  "BNBC": {
   "actuel": 1890.0,
-  "veille": 1895,
+  "veille": 1890,
   "date": "2026-12-04",
   "source": "brvm.org"
  },
  "BOAB": {
   "actuel": 8500.0,
-  "veille": 8255,
+  "veille": 8500,
   "date": "2026-12-04",
   "source": "brvm.org"
  },
  "BOABF": {
   "actuel": 7500.0,
-  "veille": 7595,
+  "veille": 7500,
   "date": "2026-12-04",
   "source": "brvm.org"
  },
@@ -63,19 +63,19 @@
  },
  "BOAM": {
   "actuel": 5600.0,
-  "veille": 5555,
+  "veille": 5600,
   "date": "2026-12-04",
   "source": "brvm.org"
  },
  "BOAN": {
   "actuel": 4400.0,
-  "veille": 4450,
+  "veille": 4400,
   "date": "2026-12-04",
   "source": "brvm.org"
  },
  "BOAS": {
   "actuel": 7990.0,
-  "veille": 7745,
+  "veille": 7990,
   "date": "2026-12-04",
   "source": "brvm.org"
  },
@@ -87,19 +87,19 @@
  },
  "CBIBF": {
   "actuel": 29900.0,
-  "veille": 29814,
+  "veille": 29900,
   "date": "2026-12-04",
   "source": "brvm.org"
  },
  "CFAC": {
   "actuel": 1195.0,
-  "veille": 1130,
+  "veille": 1195,
   "date": "2026-12-04",
   "source": "brvm.org"
  },
  "CIEC": {
   "actuel": 4560.0,
-  "veille": 4350,
+  "veille": 4560,
   "date": "2026-12-04",
   "source": "brvm.org"
  },
@@ -117,13 +117,13 @@
  },
  "FTSC": {
   "actuel": 1435.0,
-  "veille": 1430,
+  "veille": 1435,
   "date": "2026-12-04",
   "source": "brvm.org"
  },
  "LNBB": {
   "actuel": 3820.0,
-  "veille": 3655,
+  "veille": 3820,
   "date": "2026-12-04",
   "source": "brvm.org"
  },
@@ -141,7 +141,7 @@
  },
  "NTLC": {
   "actuel": 12040.0,
-  "veille": 12800,
+  "veille": 12040,
   "date": "2026-12-04",
   "source": "brvm.org"
  },
@@ -153,49 +153,49 @@
  },
  "ORAC": {
   "actuel": 19350.0,
-  "veille": 18941,
+  "veille": 19350,
   "date": "2026-12-04",
   "source": "brvm.org"
  },
  "ORGT": {
   "actuel": 2450.0,
-  "veille": 2480,
+  "veille": 2450,
   "date": "2026-12-04",
   "source": "brvm.org"
  },
  "PALC": {
   "actuel": 7440.0,
-  "veille": 7280,
+  "veille": 7440,
   "date": "2026-12-04",
   "source": "brvm.org"
  },
  "PRSC": {
   "actuel": 3750.0,
-  "veille": 3700,
+  "veille": 3750,
   "date": "2026-12-04",
   "source": "brvm.org"
  },
  "SAFC": {
   "actuel": 3545.0,
-  "veille": 3630,
+  "veille": 3545,
   "date": "2026-12-04",
   "source": "brvm.org"
  },
  "SCRC": {
   "actuel": 1400.0,
-  "veille": 1395,
+  "veille": 1400,
   "date": "2026-12-04",
   "source": "brvm.org"
  },
  "SDCC": {
   "actuel": 10550.0,
-  "veille": 10245,
+  "veille": 10550,
   "date": "2026-12-04",
   "source": "brvm.org"
  },
  "SDSC": {
   "actuel": 2410.0,
-  "veille": 2500,
+  "veille": 2410,
   "date": "2026-12-04",
   "source": "brvm.org"
  },
@@ -207,19 +207,19 @@
  },
  "SGBC": {
   "actuel": 37000.0,
-  "veille": 36616,
+  "veille": 37000,
   "date": "2026-12-04",
   "source": "brvm.org"
  },
  "SHEC": {
   "actuel": 1940.0,
-  "veille": 1850,
+  "veille": 1940,
   "date": "2026-12-04",
   "source": "brvm.org"
  },
  "SIBC": {
   "actuel": 7495.0,
-  "veille": 7490,
+  "veille": 7495,
   "date": "2026-12-04",
   "source": "brvm.org"
  },
@@ -231,61 +231,61 @@
  },
  "SIVC": {
   "actuel": 1390.0,
-  "veille": 1315,
+  "veille": 1390,
   "date": "2026-12-04",
   "source": "brvm.org"
  },
  "SLBC": {
   "actuel": 38000.0,
-  "veille": 38700,
+  "veille": 38000,
   "date": "2026-12-04",
   "source": "brvm.org"
  },
  "SMBC": {
   "actuel": 17490.0,
-  "veille": 17000,
+  "veille": 17490,
   "date": "2026-12-04",
   "source": "brvm.org"
  },
  "SNTS": {
   "actuel": 4080.0,
-  "veille": 3950,
+  "veille": 4080,
   "date": "2026-12-04",
   "source": "brvm.org"
  },
  "SOGC": {
   "actuel": 7300.0,
-  "veille": 7155,
+  "veille": 7300,
   "date": "2026-12-04",
   "source": "brvm.org"
  },
  "SPHC": {
   "actuel": 7500.0,
-  "veille": 7650,
+  "veille": 7500,
   "date": "2026-12-04",
   "source": "brvm.org"
  },
  "STAC": {
   "actuel": 2300.0,
-  "veille": 2165,
+  "veille": 2300,
   "date": "2026-12-04",
   "source": "brvm.org"
  },
  "STBC": {
   "actuel": 20800.0,
-  "veille": 20999,
+  "veille": 20800,
   "date": "2026-12-04",
   "source": "brvm.org"
  },
  "TTLC": {
   "actuel": 2810.0,
-  "veille": 2950,
+  "veille": 2810,
   "date": "2026-12-04",
   "source": "brvm.org"
  },
  "TTLS": {
   "actuel": 3595.0,
-  "veille": 3550,
+  "veille": 3595,
   "date": "2026-12-04",
   "source": "brvm.org"
  },
@@ -297,13 +297,13 @@
  },
  "UNXC": {
   "actuel": 1850.0,
-  "veille": 1830,
+  "veille": 1850,
   "date": "2026-12-04",
   "source": "brvm.org"
  },
  "SGBCI": {
   "actuel": 37000.0,
-  "veille": 36616,
+  "veille": 37000,
   "date": "2026-12-04",
   "source": "brvm.org"
  },
@@ -1372,7 +1372,7 @@
   "derniere_notif": "2026-12-04",
   "alertes_notifiees": {},
   "_indice_prec": {
-   "composite": 480.43,
+   "composite": 485.62,
    "date": "2026-12-04",
    "source": "https://www.brvm.org/fr/indices/0"
   },
@@ -2483,7 +2483,7 @@
   ]
  },
  "_indice": {
-  "composite": 480.43,
+  "composite": 485.62,
   "date": "2026-12-04",
   "source": "https://www.brvm.org/fr/indices/0"
  },
