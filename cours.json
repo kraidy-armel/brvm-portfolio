@@ -1,7 +1,7 @@
 {
  "_meta": {
-  "updated": "2026-12-04T11:35:22+00:00",
-  "updated_human": "04/12/2026 11:35 UTC",
+  "updated": "2026-12-04T11:50:09+00:00",
+  "updated_human": "04/12/2026 11:50 UTC",
   "count": 49,
   "diagnostic": {
    "brvm_officiel": "OK (https://www.brvm.org/fr/cours-actions/0, 48 titres)",
@@ -14,19 +14,19 @@
   }
  },
  "ABJC": {
-  "actuel": 2590.0,
+  "actuel": 2585.0,
   "veille": 2590,
   "date": "2026-12-04",
   "source": "brvm.org"
  },
  "BBGC": {
-  "actuel": 8405.0,
+  "actuel": 8420.0,
   "veille": 8400,
   "date": "2026-12-04",
   "source": "brvm.org"
  },
  "BICB": {
-  "actuel": 7600.0,
+  "actuel": 7605.0,
   "veille": 7600,
   "date": "2026-12-04",
   "source": "brvm.org"
@@ -68,7 +68,7 @@
   "source": "brvm.org"
  },
  "BOAN": {
-  "actuel": 4400.0,
+  "actuel": 4350.0,
   "veille": 4400,
   "date": "2026-12-04",
   "source": "brvm.org"
@@ -86,8 +86,8 @@
   "source": "brvm.org"
  },
  "CBIBF": {
-  "actuel": 30000.0,
-  "veille": 29901,
+  "actuel": 30005.0,
+  "veille": 29900,
   "date": "2026-12-04",
   "source": "brvm.org"
  },
@@ -134,7 +134,7 @@
   "source": "brvm.org"
  },
  "NSBC": {
-  "actuel": 16525.0,
+  "actuel": 16505.0,
   "veille": 16495,
   "date": "2026-12-04",
   "source": "brvm.org"
@@ -146,13 +146,13 @@
   "source": "brvm.org"
  },
  "ONTBF": {
-  "actuel": 2800.0,
+  "actuel": 2655.0,
   "veille": 2820,
   "date": "2026-12-04",
   "source": "brvm.org"
  },
  "ORAC": {
-  "actuel": 19500.0,
+  "actuel": 19800.0,
   "veille": 19349,
   "date": "2026-12-04",
   "source": "brvm.org"
@@ -176,13 +176,13 @@
   "source": "brvm.org"
  },
  "SAFC": {
-  "actuel": 3535.0,
+  "actuel": 3300.0,
   "veille": 3545,
   "date": "2026-12-04",
   "source": "brvm.org"
  },
  "SCRC": {
-  "actuel": 1305.0,
+  "actuel": 1390.0,
   "veille": 1400,
   "date": "2026-12-04",
   "source": "brvm.org"
@@ -206,7 +206,7 @@
   "source": "brvm.org"
  },
  "SGBC": {
-  "actuel": 37300.0,
+  "actuel": 37370.0,
   "veille": 37000,
   "date": "2026-12-04",
   "source": "brvm.org"
@@ -248,7 +248,7 @@
   "source": "brvm.org"
  },
  "SNTS": {
-  "actuel": 4090.0,
+  "actuel": 4100.0,
   "veille": 4080,
   "date": "2026-12-04",
   "source": "brvm.org"
@@ -302,7 +302,7 @@
   "source": "brvm.org"
  },
  "SGBCI": {
-  "actuel": 37300.0,
+  "actuel": 37370.0,
   "veille": 37000,
   "date": "2026-12-04",
   "source": "brvm.org"
@@ -329,7 +329,7 @@
     "2026-12-01": 2590.0,
     "2026-12-02": 2550.0,
     "2026-12-03": 2590.0,
-    "2026-12-04": 2590.0
+    "2026-12-04": 2585.0
    },
    "BICB": {
     "2026-11-09": 7980.0,
@@ -351,7 +351,7 @@
     "2026-12-01": 7555.0,
     "2026-12-02": 7595.0,
     "2026-12-03": 7600.0,
-    "2026-12-04": 7600.0
+    "2026-12-04": 7605.0
    },
    "BICC": {
     "2026-11-09": 32900.0,
@@ -505,7 +505,7 @@
     "2026-12-01": 4500.0,
     "2026-12-02": 4450.0,
     "2026-12-03": 4400.0,
-    "2026-12-04": 4400.0
+    "2026-12-04": 4350.0
    },
    "BOAS": {
     "2026-11-09": 8280.0,
@@ -571,7 +571,7 @@
     "2026-12-01": 27735.0,
     "2026-12-02": 29815.0,
     "2026-12-03": 29900.0,
-    "2026-12-04": 30000.0
+    "2026-12-04": 30005.0
    },
    "CFAC": {
     "2026-11-09": 1295.0,
@@ -747,7 +747,7 @@
     "2026-12-01": 15950.0,
     "2026-12-02": 16495.0,
     "2026-12-03": 16495.0,
-    "2026-12-04": 16525.0
+    "2026-12-04": 16505.0
    },
    "NTLC": {
     "2026-11-09": 13150.0,
@@ -791,7 +791,7 @@
     "2026-12-01": 2810.0,
     "2026-12-02": 2820.0,
     "2026-12-03": 2820.0,
-    "2026-12-04": 2800.0
+    "2026-12-04": 2655.0
    },
    "ORAC": {
     "2026-11-09": 21000.0,
@@ -813,7 +813,7 @@
     "2026-12-01": 18900.0,
     "2026-12-02": 18940.0,
     "2026-12-03": 19350.0,
-    "2026-12-04": 19500.0
+    "2026-12-04": 19800.0
    },
    "ORGT": {
     "2026-11-09": 2650.0,
@@ -901,7 +901,7 @@
     "2026-12-01": 3545.0,
     "2026-12-02": 3630.0,
     "2026-12-03": 3545.0,
-    "2026-12-04": 3535.0
+    "2026-12-04": 3300.0
    },
    "SCRC": {
     "2026-11-09": 1595.0,
@@ -923,7 +923,7 @@
     "2026-12-01": 1410.0,
     "2026-12-02": 1395.0,
     "2026-12-03": 1400.0,
-    "2026-12-04": 1305.0
+    "2026-12-04": 1390.0
    },
    "SDCC": {
     "2026-11-09": 12300.0,
@@ -1011,7 +1011,7 @@
     "2026-12-01": 37000.0,
     "2026-12-02": 36615.0,
     "2026-12-03": 37000.0,
-    "2026-12-04": 37300.0
+    "2026-12-04": 37370.0
    },
    "SHEC": {
     "2026-11-09": 2120.0,
@@ -1165,7 +1165,7 @@
     "2026-12-01": 3680.0,
     "2026-12-02": 3950.0,
     "2026-12-03": 4080.0,
-    "2026-12-04": 4090.0
+    "2026-12-04": 4100.0
    },
    "SOGC": {
     "2026-11-09": 7650.0,
@@ -1366,7 +1366,7 @@
     "2026-12-01": 8195.0,
     "2026-12-02": 8450.0,
     "2026-12-03": 8400.0,
-    "2026-12-04": 8405.0
+    "2026-12-04": 8420.0
    }
   },
   "derniere_notif": "2026-12-04",
@@ -2035,18 +2035,6 @@
    {
     "date": "2026-06-26",
     "societe": "SITAB",
-    "titre": "SITAB CI : Pouvoir Personne Physique - Assemblée Générale Ordinaire",
-    "type": "ago"
-   },
-   {
-    "date": "2026-06-26",
-    "societe": "AIR LIQUIDE CI",
-    "titre": "Avis de convocation - Assemblée Générale Ordinaire - ERIUM CI",
-    "type": "ago"
-   },
-   {
-    "date": "2026-06-26",
-    "societe": "SITAB",
     "titre": "SITAB CI : Avis de convocation - Assemblée Générale Ordinaire",
     "type": "ago"
    },
@@ -2054,6 +2042,18 @@
     "date": "2026-06-26",
     "societe": "SITAB",
     "titre": "SITAB CI : Pouvoir Personne Morale - Assemblée Générale Ordinaire",
+    "type": "ago"
+   },
+   {
+    "date": "2026-06-26",
+    "societe": "SITAB",
+    "titre": "SITAB CI : Pouvoir Personne Physique - Assemblée Générale Ordinaire",
+    "type": "ago"
+   },
+   {
+    "date": "2026-06-26",
+    "societe": "AIR LIQUIDE CI",
+    "titre": "Avis de convocation - Assemblée Générale Ordinaire - ERIUM CI",
     "type": "ago"
    },
    {
@@ -2719,18 +2719,6 @@
   {
    "date": "2026-06-26",
    "societe": "SITAB",
-   "titre": "SITAB CI : Pouvoir Personne Physique - Assemblée Générale Ordinaire",
-   "type": "ago"
-  },
-  {
-   "date": "2026-06-26",
-   "societe": "AIR LIQUIDE CI",
-   "titre": "Avis de convocation - Assemblée Générale Ordinaire - ERIUM CI",
-   "type": "ago"
-  },
-  {
-   "date": "2026-06-26",
-   "societe": "SITAB",
    "titre": "SITAB CI : Avis de convocation - Assemblée Générale Ordinaire",
    "type": "ago"
   },
@@ -2738,6 +2726,18 @@
    "date": "2026-06-26",
    "societe": "SITAB",
    "titre": "SITAB CI : Pouvoir Personne Morale - Assemblée Générale Ordinaire",
+   "type": "ago"
+  },
+  {
+   "date": "2026-06-26",
+   "societe": "SITAB",
+   "titre": "SITAB CI : Pouvoir Personne Physique - Assemblée Générale Ordinaire",
+   "type": "ago"
+  },
+  {
+   "date": "2026-06-26",
+   "societe": "AIR LIQUIDE CI",
+   "titre": "Avis de convocation - Assemblée Générale Ordinaire - ERIUM CI",
    "type": "ago"
   },
   {
