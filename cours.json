@@ -1,7 +1,7 @@
 {
  "_meta": {
-  "updated": "2026-12-08T12:50:08+00:00",
-  "updated_human": "08/12/2026 12:50 UTC",
+  "updated": "2026-12-08T13:05:09+00:00",
+  "updated_human": "08/12/2026 13:05 UTC",
   "count": 49,
   "diagnostic": {
    "brvm_officiel": "OK (https://www.brvm.org/fr/cours-actions/0, 48 titres)",
@@ -20,13 +20,13 @@
   "source": "brvm.org"
  },
  "BBGC": {
-  "actuel": 8285.0,
+  "actuel": 8290.0,
   "veille": 8290,
   "date": "2026-12-08",
   "source": "brvm.org"
  },
  "BICB": {
-  "actuel": 7050.0,
+  "actuel": 7110.0,
   "veille": 7600,
   "date": "2026-12-08",
   "source": "brvm.org"
@@ -62,7 +62,7 @@
   "source": "brvm.org"
  },
  "BOAM": {
-  "actuel": 5540.0,
+  "actuel": 5500.0,
   "veille": 5390,
   "date": "2026-12-08",
   "source": "brvm.org"
@@ -74,7 +74,7 @@
   "source": "brvm.org"
  },
  "BOAS": {
-  "actuel": 7990.0,
+  "actuel": 7950.0,
   "veille": 8000,
   "date": "2026-12-08",
   "source": "brvm.org"
@@ -98,7 +98,7 @@
   "source": "brvm.org"
  },
  "CIEC": {
-  "actuel": 4690.0,
+  "actuel": 4680.0,
   "veille": 4505,
   "date": "2026-12-08",
   "source": "brvm.org"
@@ -116,7 +116,7 @@
   "source": "brvm.org"
  },
  "FTSC": {
-  "actuel": 1505.0,
+  "actuel": 1530.0,
   "veille": 1500,
   "date": "2026-12-08",
   "source": "brvm.org"
@@ -152,8 +152,8 @@
   "source": "brvm.org"
  },
  "ORAC": {
-  "actuel": 20000.0,
-  "veille": 19600,
+  "actuel": 19995.0,
+  "veille": 19599,
   "date": "2026-12-08",
   "source": "brvm.org"
  },
@@ -182,7 +182,7 @@
   "source": "brvm.org"
  },
  "SCRC": {
-  "actuel": 1355.0,
+  "actuel": 1360.0,
   "veille": 1350,
   "date": "2026-12-08",
   "source": "brvm.org"
@@ -206,8 +206,8 @@
   "source": "brvm.org"
  },
  "SGBC": {
-  "actuel": 37300.0,
-  "veille": 37074,
+  "actuel": 37370.0,
+  "veille": 37073,
   "date": "2026-12-08",
   "source": "brvm.org"
  },
@@ -302,8 +302,8 @@
   "source": "brvm.org"
  },
  "SGBCI": {
-  "actuel": 37300.0,
-  "veille": 37074,
+  "actuel": 37370.0,
+  "veille": 37073,
   "date": "2026-12-08",
   "source": "brvm.org"
  },
@@ -351,7 +351,7 @@
     "2026-12-03": 7600.0,
     "2026-12-04": 7700.0,
     "2026-12-07": 7600.0,
-    "2026-12-08": 7050.0
+    "2026-12-08": 7110.0
    },
    "BICC": {
     "2026-11-11": 31700.0,
@@ -483,7 +483,7 @@
     "2026-12-03": 5600.0,
     "2026-12-04": 5540.0,
     "2026-12-07": 5390.0,
-    "2026-12-08": 5540.0
+    "2026-12-08": 5500.0
    },
    "BOAN": {
     "2026-11-11": 4920.0,
@@ -527,7 +527,7 @@
     "2026-12-03": 7990.0,
     "2026-12-04": 7900.0,
     "2026-12-07": 8000.0,
-    "2026-12-08": 7990.0
+    "2026-12-08": 7950.0
    },
    "CABC": {
     "2026-11-11": 2910.0,
@@ -615,7 +615,7 @@
     "2026-12-03": 4560.0,
     "2026-12-04": 4650.0,
     "2026-12-07": 4505.0,
-    "2026-12-08": 4690.0
+    "2026-12-08": 4680.0
    },
    "ECOC": {
     "2026-11-11": 15550.0,
@@ -681,7 +681,7 @@
     "2026-12-03": 1435.0,
     "2026-12-04": 1430.0,
     "2026-12-07": 1500.0,
-    "2026-12-08": 1505.0
+    "2026-12-08": 1530.0
    },
    "LNBB": {
     "2026-11-11": 3900.0,
@@ -813,7 +813,7 @@
     "2026-12-03": 19350.0,
     "2026-12-04": 19350.0,
     "2026-12-07": 19600.0,
-    "2026-12-08": 20000.0
+    "2026-12-08": 19995.0
    },
    "ORGT": {
     "2026-11-11": 2550.0,
@@ -923,7 +923,7 @@
     "2026-12-03": 1400.0,
     "2026-12-04": 1390.0,
     "2026-12-07": 1350.0,
-    "2026-12-08": 1355.0
+    "2026-12-08": 1360.0
    },
    "SDCC": {
     "2026-11-11": 12500.0,
@@ -1011,7 +1011,7 @@
     "2026-12-03": 37000.0,
     "2026-12-04": 37370.0,
     "2026-12-07": 37075.0,
-    "2026-12-08": 37300.0
+    "2026-12-08": 37370.0
    },
    "SHEC": {
     "2026-11-11": 2100.0,
@@ -1366,7 +1366,7 @@
     "2026-12-03": 8400.0,
     "2026-12-04": 8400.0,
     "2026-12-07": 8290.0,
-    "2026-12-08": 8285.0
+    "2026-12-08": 8290.0
    }
   },
   "derniere_notif": "2026-12-08",
@@ -1981,12 +1981,6 @@
    {
     "date": "2026-08-03",
     "societe": "BOLLORE TRANSPORT & LOGISTICS",
-    "titre": "AFRICA GLOBAL LOGISTICS CI : Avis de convocation - Assemblée Générale Mixte",
-    "type": "ago"
-   },
-   {
-    "date": "2026-08-03",
-    "societe": "BOLLORE TRANSPORT & LOGISTICS",
     "titre": "AFRICA GLOBAL LOGISTICS CI : Pouvoir - Assemblée Générale Mixte",
     "type": "ago"
    },
@@ -1994,6 +1988,12 @@
     "date": "2026-08-03",
     "societe": "BOLLORE TRANSPORT & LOGISTICS",
     "titre": "AFRICA GLOBAL LOGISTICS CI - Formulaire de vote par correspondance - Assemblée Générale Mixte",
+    "type": "ago"
+   },
+   {
+    "date": "2026-08-03",
+    "societe": "BOLLORE TRANSPORT & LOGISTICS",
+    "titre": "AFRICA GLOBAL LOGISTICS CI : Avis de convocation - Assemblée Générale Mixte",
     "type": "ago"
    },
    {
@@ -2011,13 +2011,13 @@
    {
     "date": "2026-06-30",
     "societe": "UNIWAX CI",
-    "titre": "UNIWAX CI : Formulaire de vote par correspondance - Assemblée Générale Ordinaire",
+    "titre": "UNIWAX CI : Avis de convocation et Projet de résolution - Assemblée Générale Ordinaire",
     "type": "ago"
    },
    {
     "date": "2026-06-30",
     "societe": "UNIWAX CI",
-    "titre": "UNIWAX CI : Avis de convocation et Projet de résolution - Assemblée Générale Ordinaire",
+    "titre": "UNIWAX CI : Formulaire de vote par correspondance - Assemblée Générale Ordinaire",
     "type": "ago"
    },
    {
@@ -2665,12 +2665,6 @@
   {
    "date": "2026-08-03",
    "societe": "BOLLORE TRANSPORT & LOGISTICS",
-   "titre": "AFRICA GLOBAL LOGISTICS CI : Avis de convocation - Assemblée Générale Mixte",
-   "type": "ago"
-  },
-  {
-   "date": "2026-08-03",
-   "societe": "BOLLORE TRANSPORT & LOGISTICS",
    "titre": "AFRICA GLOBAL LOGISTICS CI : Pouvoir - Assemblée Générale Mixte",
    "type": "ago"
   },
@@ -2678,6 +2672,12 @@
    "date": "2026-08-03",
    "societe": "BOLLORE TRANSPORT & LOGISTICS",
    "titre": "AFRICA GLOBAL LOGISTICS CI - Formulaire de vote par correspondance - Assemblée Générale Mixte",
+   "type": "ago"
+  },
+  {
+   "date": "2026-08-03",
+   "societe": "BOLLORE TRANSPORT & LOGISTICS",
+   "titre": "AFRICA GLOBAL LOGISTICS CI : Avis de convocation - Assemblée Générale Mixte",
    "type": "ago"
   },
   {
@@ -2695,13 +2695,13 @@
   {
    "date": "2026-06-30",
    "societe": "UNIWAX CI",
-   "titre": "UNIWAX CI : Formulaire de vote par correspondance - Assemblée Générale Ordinaire",
+   "titre": "UNIWAX CI : Avis de convocation et Projet de résolution - Assemblée Générale Ordinaire",
    "type": "ago"
   },
   {
    "date": "2026-06-30",
    "societe": "UNIWAX CI",
-   "titre": "UNIWAX CI : Avis de convocation et Projet de résolution - Assemblée Générale Ordinaire",
+   "titre": "UNIWAX CI : Formulaire de vote par correspondance - Assemblée Générale Ordinaire",
    "type": "ago"
   },
   {
