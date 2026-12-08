@@ -1,7 +1,7 @@
 {
  "_meta": {
-  "updated": "2026-12-08T09:05:13+00:00",
-  "updated_human": "08/12/2026 09:05 UTC",
+  "updated": "2026-12-08T09:20:10+00:00",
+  "updated_human": "08/12/2026 09:20 UTC",
   "count": 49,
   "diagnostic": {
    "brvm_officiel": "OK (https://www.brvm.org/fr/cours-actions/0, 48 titres)",
@@ -9,7 +9,7 @@
    "alertes_perso": "aucun seuil franchi",
    "resultat": "49 titres",
    "dates_couvertes": "2026-12-08 -> 2026-12-08",
-   "indice_composite": "488.53 (https://www.brvm.org/fr/indices/0)",
+   "indice_composite": "485.85 (https://www.brvm.org/fr/indices/0)",
    "annonces": "72 annonce(s)"
   }
  },
@@ -21,85 +21,85 @@
  },
  "BBGC": {
   "actuel": 8290.0,
-  "veille": 8400,
+  "veille": 8290,
   "date": "2026-12-08",
   "source": "brvm.org"
  },
  "BICB": {
   "actuel": 7600.0,
-  "veille": 7700,
+  "veille": 7600,
   "date": "2026-12-08",
   "source": "brvm.org"
  },
  "BICC": {
   "actuel": 30000.0,
-  "veille": 30896,
+  "veille": 30000,
   "date": "2026-12-08",
   "source": "brvm.org"
  },
  "BNBC": {
   "actuel": 1760.0,
-  "veille": 1880,
+  "veille": 1760,
   "date": "2026-12-08",
   "source": "brvm.org"
  },
  "BOAB": {
   "actuel": 8280.0,
-  "veille": 8500,
+  "veille": 8280,
   "date": "2026-12-08",
   "source": "brvm.org"
  },
  "BOABF": {
   "actuel": 7700.0,
-  "veille": 7800,
+  "veille": 7700,
   "date": "2026-12-08",
   "source": "brvm.org"
  },
  "BOAC": {
   "actuel": 11650.0,
-  "veille": 11660,
+  "veille": 11650,
   "date": "2026-12-08",
   "source": "brvm.org"
  },
  "BOAM": {
   "actuel": 5390.0,
-  "veille": 5540,
+  "veille": 5390,
   "date": "2026-12-08",
   "source": "brvm.org"
  },
  "BOAN": {
   "actuel": 4440.0,
-  "veille": 4400,
+  "veille": 4440,
   "date": "2026-12-08",
   "source": "brvm.org"
  },
  "BOAS": {
   "actuel": 8000.0,
-  "veille": 7900,
+  "veille": 8000,
   "date": "2026-12-08",
   "source": "brvm.org"
  },
  "CABC": {
   "actuel": 2500.0,
-  "veille": 2520,
+  "veille": 2500,
   "date": "2026-12-08",
   "source": "brvm.org"
  },
  "CBIBF": {
   "actuel": 30000.0,
-  "veille": 29904,
+  "veille": 30000,
   "date": "2026-12-08",
   "source": "brvm.org"
  },
  "CFAC": {
   "actuel": 1250.0,
-  "veille": 1195,
+  "veille": 1250,
   "date": "2026-12-08",
   "source": "brvm.org"
  },
  "CIEC": {
   "actuel": 4505.0,
-  "veille": 4650,
+  "veille": 4505,
   "date": "2026-12-08",
   "source": "brvm.org"
  },
@@ -111,19 +111,19 @@
  },
  "ETIT": {
   "actuel": 49.0,
-  "veille": 50,
+  "veille": 49,
   "date": "2026-12-08",
   "source": "brvm.org"
  },
  "FTSC": {
   "actuel": 1500.0,
-  "veille": 1430,
+  "veille": 1500,
   "date": "2026-12-08",
   "source": "brvm.org"
  },
  "LNBB": {
   "actuel": 3795.0,
-  "veille": 3800,
+  "veille": 3795,
   "date": "2026-12-08",
   "source": "brvm.org"
  },
@@ -135,7 +135,7 @@
  },
  "NSBC": {
   "actuel": 16700.0,
-  "veille": 16525,
+  "veille": 16700,
   "date": "2026-12-08",
   "source": "brvm.org"
  },
@@ -147,55 +147,55 @@
  },
  "ONTBF": {
   "actuel": 2885.0,
-  "veille": 2880,
+  "veille": 2885,
   "date": "2026-12-08",
   "source": "brvm.org"
  },
  "ORAC": {
   "actuel": 19600.0,
-  "veille": 19350,
+  "veille": 19600,
   "date": "2026-12-08",
   "source": "brvm.org"
  },
  "ORGT": {
   "actuel": 2665.0,
-  "veille": 2480,
+  "veille": 2665,
   "date": "2026-12-08",
   "source": "brvm.org"
  },
  "PALC": {
   "actuel": 7500.0,
-  "veille": 7400,
+  "veille": 7500,
   "date": "2026-12-08",
   "source": "brvm.org"
  },
  "PRSC": {
   "actuel": 3945.0,
-  "veille": 3800,
+  "veille": 3945,
   "date": "2026-12-08",
   "source": "brvm.org"
  },
  "SAFC": {
   "actuel": 3445.0,
-  "veille": 3550,
+  "veille": 3445,
   "date": "2026-12-08",
   "source": "brvm.org"
  },
  "SCRC": {
   "actuel": 1350.0,
-  "veille": 1390,
+  "veille": 1350,
   "date": "2026-12-08",
   "source": "brvm.org"
  },
  "SDCC": {
   "actuel": 10395.0,
-  "veille": 10450,
+  "veille": 10395,
   "date": "2026-12-08",
   "source": "brvm.org"
  },
  "SDSC": {
   "actuel": 2350.0,
-  "veille": 2450,
+  "veille": 2350,
   "date": "2026-12-08",
   "source": "brvm.org"
  },
@@ -207,19 +207,19 @@
  },
  "SGBC": {
   "actuel": 37075.0,
-  "veille": 37370,
+  "veille": 37075,
   "date": "2026-12-08",
   "source": "brvm.org"
  },
  "SHEC": {
   "actuel": 1990.0,
-  "veille": 2000,
+  "veille": 1990,
   "date": "2026-12-08",
   "source": "brvm.org"
  },
  "SIBC": {
   "actuel": 7500.0,
-  "veille": 7550,
+  "veille": 7500,
   "date": "2026-12-08",
   "source": "brvm.org"
  },
@@ -231,55 +231,55 @@
  },
  "SIVC": {
   "actuel": 1500.0,
-  "veille": 1490,
+  "veille": 1500,
   "date": "2026-12-08",
   "source": "brvm.org"
  },
  "SLBC": {
   "actuel": 36525.0,
-  "veille": 37600,
+  "veille": 36525,
   "date": "2026-12-08",
   "source": "brvm.org"
  },
  "SMBC": {
   "actuel": 18000.0,
-  "veille": 17500,
+  "veille": 18000,
   "date": "2026-12-08",
   "source": "brvm.org"
  },
  "SNTS": {
   "actuel": 4000.0,
-  "veille": 4100,
+  "veille": 4000,
   "date": "2026-12-08",
   "source": "brvm.org"
  },
  "SOGC": {
   "actuel": 7355.0,
-  "veille": 7350,
+  "veille": 7355,
   "date": "2026-12-08",
   "source": "brvm.org"
  },
  "SPHC": {
   "actuel": 7650.0,
-  "veille": 7770,
+  "veille": 7650,
   "date": "2026-12-08",
   "source": "brvm.org"
  },
  "STAC": {
   "actuel": 2150.0,
-  "veille": 2200,
+  "veille": 2150,
   "date": "2026-12-08",
   "source": "brvm.org"
  },
  "STBC": {
   "actuel": 20800.0,
-  "veille": 20501,
+  "veille": 20800,
   "date": "2026-12-08",
   "source": "brvm.org"
  },
  "TTLC": {
   "actuel": 2850.0,
-  "veille": 2900,
+  "veille": 2850,
   "date": "2026-12-08",
   "source": "brvm.org"
  },
@@ -291,19 +291,19 @@
  },
  "UNLC": {
   "actuel": 43000.0,
-  "veille": 40000,
+  "veille": 43000,
   "date": "2026-12-08",
   "source": "brvm.org"
  },
  "UNXC": {
   "actuel": 1830.0,
-  "veille": 1845,
+  "veille": 1830,
   "date": "2026-12-08",
   "source": "brvm.org"
  },
  "SGBCI": {
   "actuel": 37075.0,
-  "veille": 37370,
+  "veille": 37075,
   "date": "2026-12-08",
   "source": "brvm.org"
  },
@@ -1372,7 +1372,7 @@
   "derniere_notif": "2026-12-08",
   "alertes_notifiees": {},
   "_indice_prec": {
-   "composite": 488.53,
+   "composite": 485.85,
    "date": "2026-12-08",
    "source": "https://www.brvm.org/fr/indices/0"
   },
@@ -2034,6 +2034,12 @@
    },
    {
     "date": "2026-06-26",
+    "societe": "AIR LIQUIDE CI",
+    "titre": "Avis de convocation - Assemblée Générale Ordinaire - ERIUM CI",
+    "type": "ago"
+   },
+   {
+    "date": "2026-06-26",
     "societe": "SITAB",
     "titre": "SITAB CI : Avis de convocation - Assemblée Générale Ordinaire",
     "type": "ago"
@@ -2048,12 +2054,6 @@
     "date": "2026-06-26",
     "societe": "SITAB",
     "titre": "SITAB CI : Pouvoir Personne Physique - Assemblée Générale Ordinaire",
-    "type": "ago"
-   },
-   {
-    "date": "2026-06-26",
-    "societe": "AIR LIQUIDE CI",
-    "titre": "Avis de convocation - Assemblée Générale Ordinaire - ERIUM CI",
     "type": "ago"
    },
    {
@@ -2483,7 +2483,7 @@
   ]
  },
  "_indice": {
-  "composite": 488.53,
+  "composite": 485.85,
   "date": "2026-12-08",
   "source": "https://www.brvm.org/fr/indices/0"
  },
@@ -2718,6 +2718,12 @@
   },
   {
    "date": "2026-06-26",
+   "societe": "AIR LIQUIDE CI",
+   "titre": "Avis de convocation - Assemblée Générale Ordinaire - ERIUM CI",
+   "type": "ago"
+  },
+  {
+   "date": "2026-06-26",
    "societe": "SITAB",
    "titre": "SITAB CI : Avis de convocation - Assemblée Générale Ordinaire",
    "type": "ago"
@@ -2732,12 +2738,6 @@
    "date": "2026-06-26",
    "societe": "SITAB",
    "titre": "SITAB CI : Pouvoir Personne Physique - Assemblée Générale Ordinaire",
-   "type": "ago"
-  },
-  {
-   "date": "2026-06-26",
-   "societe": "AIR LIQUIDE CI",
-   "titre": "Avis de convocation - Assemblée Générale Ordinaire - ERIUM CI",
    "type": "ago"
   },
   {
