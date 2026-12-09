@@ -1,7 +1,7 @@
 {
  "_meta": {
-  "updated": "2026-12-09T14:05:14+00:00",
-  "updated_human": "09/12/2026 14:05 UTC",
+  "updated": "2026-12-09T14:20:13+00:00",
+  "updated_human": "09/12/2026 14:20 UTC",
   "count": 49,
   "diagnostic": {
    "brvm_officiel": "OK (https://www.brvm.org/fr/cours-actions/0, 48 titres)",
@@ -170,7 +170,7 @@
   "source": "brvm.org"
  },
  "PRSC": {
-  "actuel": 3650.0,
+  "actuel": 3800.0,
   "veille": 3800,
   "date": "2026-12-09",
   "source": "brvm.org"
@@ -879,7 +879,7 @@
     "2026-12-04": 3800.0,
     "2026-12-07": 3945.0,
     "2026-12-08": 3800.0,
-    "2026-12-09": 3650.0
+    "2026-12-09": 3800.0
    },
    "SAFC": {
     "2026-11-12": 3685.0,
@@ -2022,14 +2022,14 @@
    },
    {
     "date": "2026-06-29",
-    "societe": "LNB",
-    "titre": "LNB BN (Annule et remplace le précédent) : Avis de convocation - Assemblée Générale Ordinaire",
+    "societe": "AIR LIQUIDE CI",
+    "titre": "ERIUM CI : Pouvoir - Assemblée Générale Ordinaire",
     "type": "ago"
    },
    {
     "date": "2026-06-29",
-    "societe": "AIR LIQUIDE CI",
-    "titre": "ERIUM CI : Pouvoir - Assemblée Générale Ordinaire",
+    "societe": "LNB",
+    "titre": "LNB BN (Annule et remplace le précédent) : Avis de convocation - Assemblée Générale Ordinaire",
     "type": "ago"
    },
    {
@@ -2706,14 +2706,14 @@
   },
   {
    "date": "2026-06-29",
-   "societe": "LNB",
-   "titre": "LNB BN (Annule et remplace le précédent) : Avis de convocation - Assemblée Générale Ordinaire",
+   "societe": "AIR LIQUIDE CI",
+   "titre": "ERIUM CI : Pouvoir - Assemblée Générale Ordinaire",
    "type": "ago"
   },
   {
    "date": "2026-06-29",
-   "societe": "AIR LIQUIDE CI",
-   "titre": "ERIUM CI : Pouvoir - Assemblée Générale Ordinaire",
+   "societe": "LNB",
+   "titre": "LNB BN (Annule et remplace le précédent) : Avis de convocation - Assemblée Générale Ordinaire",
    "type": "ago"
   },
   {
