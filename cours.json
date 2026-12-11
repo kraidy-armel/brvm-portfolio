@@ -1,7 +1,7 @@
 {
  "_meta": {
-  "updated": "2026-12-11T12:35:19+00:00",
-  "updated_human": "11/12/2026 12:35 UTC",
+  "updated": "2026-12-11T12:50:12+00:00",
+  "updated_human": "11/12/2026 12:50 UTC",
   "count": 49,
   "diagnostic": {
    "brvm_officiel": "OK (https://www.brvm.org/fr/cours-actions/0, 48 titres)",
@@ -260,7 +260,7 @@
   "source": "brvm.org"
  },
  "SPHC": {
-  "actuel": 7550.0,
+  "actuel": 7500.0,
   "veille": 7500,
   "date": "2026-12-11",
   "source": "brvm.org"
@@ -278,7 +278,7 @@
   "source": "brvm.org"
  },
  "TTLC": {
-  "actuel": 2850.0,
+  "actuel": 2750.0,
   "veille": 2850,
   "date": "2026-12-11",
   "source": "brvm.org"
@@ -1209,7 +1209,7 @@
     "2026-12-08": 7600.0,
     "2026-12-09": 7650.0,
     "2026-12-10": 7500.0,
-    "2026-12-11": 7550.0
+    "2026-12-11": 7500.0
    },
    "STAC": {
     "2026-11-16": 2090.0,
@@ -1275,7 +1275,7 @@
     "2026-12-08": 2900.0,
     "2026-12-09": 2900.0,
     "2026-12-10": 2850.0,
-    "2026-12-11": 2850.0
+    "2026-12-11": 2750.0
    },
    "TTLS": {
     "2026-11-16": 3695.0,
@@ -2029,6 +2029,12 @@
    {
     "date": "2026-06-26",
     "societe": "SITAB",
+    "titre": "SITAB CI : Avis de convocation - Assemblée Générale Ordinaire",
+    "type": "ago"
+   },
+   {
+    "date": "2026-06-26",
+    "societe": "SITAB",
     "titre": "SITAB CI : Pouvoir Personne Morale - Assemblée Générale Ordinaire",
     "type": "ago"
    },
@@ -2042,12 +2048,6 @@
     "date": "2026-06-26",
     "societe": "AIR LIQUIDE CI",
     "titre": "Avis de convocation - Assemblée Générale Ordinaire - ERIUM CI",
-    "type": "ago"
-   },
-   {
-    "date": "2026-06-26",
-    "societe": "SITAB",
-    "titre": "SITAB CI : Avis de convocation - Assemblée Générale Ordinaire",
     "type": "ago"
    },
    {
@@ -2707,6 +2707,12 @@
   {
    "date": "2026-06-26",
    "societe": "SITAB",
+   "titre": "SITAB CI : Avis de convocation - Assemblée Générale Ordinaire",
+   "type": "ago"
+  },
+  {
+   "date": "2026-06-26",
+   "societe": "SITAB",
    "titre": "SITAB CI : Pouvoir Personne Morale - Assemblée Générale Ordinaire",
    "type": "ago"
   },
@@ -2720,12 +2726,6 @@
    "date": "2026-06-26",
    "societe": "AIR LIQUIDE CI",
    "titre": "Avis de convocation - Assemblée Générale Ordinaire - ERIUM CI",
-   "type": "ago"
-  },
-  {
-   "date": "2026-06-26",
-   "societe": "SITAB",
-   "titre": "SITAB CI : Avis de convocation - Assemblée Générale Ordinaire",
    "type": "ago"
   },
   {
