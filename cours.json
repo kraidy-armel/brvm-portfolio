@@ -1,7 +1,7 @@
 {
  "_meta": {
-  "updated": "2026-12-11T12:05:22+00:00",
-  "updated_human": "11/12/2026 12:05 UTC",
+  "updated": "2026-12-11T12:20:22+00:00",
+  "updated_human": "11/12/2026 12:20 UTC",
   "count": 49,
   "diagnostic": {
    "brvm_officiel": "OK (https://www.brvm.org/fr/cours-actions/0, 48 titres)",
@@ -20,7 +20,7 @@
   "source": "brvm.org"
  },
  "BBGC": {
-  "actuel": 7970.0,
+  "actuel": 7980.0,
   "veille": 7825,
   "date": "2026-12-11",
   "source": "brvm.org"
@@ -56,7 +56,7 @@
   "source": "brvm.org"
  },
  "BOAC": {
-  "actuel": 11590.0,
+  "actuel": 11585.0,
   "veille": 11590,
   "date": "2026-12-11",
   "source": "brvm.org"
@@ -461,7 +461,7 @@
     "2026-12-08": 11795.0,
     "2026-12-09": 11650.0,
     "2026-12-10": 11590.0,
-    "2026-12-11": 11590.0
+    "2026-12-11": 11585.0
    },
    "BOAM": {
     "2026-11-16": 5595.0,
@@ -1366,7 +1366,7 @@
     "2026-12-08": 8050.0,
     "2026-12-09": 7750.0,
     "2026-12-10": 7825.0,
-    "2026-12-11": 7970.0
+    "2026-12-11": 7980.0
    }
   },
   "derniere_notif": "2026-12-11",
@@ -2016,14 +2016,14 @@
    },
    {
     "date": "2026-06-29",
-    "societe": "AIR LIQUIDE CI",
-    "titre": "ERIUM CI : Pouvoir - Assemblée Générale Ordinaire",
+    "societe": "LNB",
+    "titre": "LNB BN (Annule et remplace le précédent) : Avis de convocation - Assemblée Générale Ordinaire",
     "type": "ago"
    },
    {
     "date": "2026-06-29",
-    "societe": "LNB",
-    "titre": "LNB BN (Annule et remplace le précédent) : Avis de convocation - Assemblée Générale Ordinaire",
+    "societe": "AIR LIQUIDE CI",
+    "titre": "ERIUM CI : Pouvoir - Assemblée Générale Ordinaire",
     "type": "ago"
    },
    {
@@ -2694,14 +2694,14 @@
   },
   {
    "date": "2026-06-29",
-   "societe": "AIR LIQUIDE CI",
-   "titre": "ERIUM CI : Pouvoir - Assemblée Générale Ordinaire",
+   "societe": "LNB",
+   "titre": "LNB BN (Annule et remplace le précédent) : Avis de convocation - Assemblée Générale Ordinaire",
    "type": "ago"
   },
   {
    "date": "2026-06-29",
-   "societe": "LNB",
-   "titre": "LNB BN (Annule et remplace le précédent) : Avis de convocation - Assemblée Générale Ordinaire",
+   "societe": "AIR LIQUIDE CI",
+   "titre": "ERIUM CI : Pouvoir - Assemblée Générale Ordinaire",
    "type": "ago"
   },
   {
