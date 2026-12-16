@@ -1,7 +1,7 @@
 {
  "_meta": {
-  "updated": "2026-12-16T12:20:12+00:00",
-  "updated_human": "16/12/2026 12:20 UTC",
+  "updated": "2026-12-16T12:35:15+00:00",
+  "updated_human": "16/12/2026 12:35 UTC",
   "count": 0,
   "diagnostic": {
    "brvm_officiel": "https://www.brvm.org/en/cours-actions/0 -> HTTPSConnectionPool(host='www.brvm.org', port=443): Max retries exceeded with url: /en/cours-actions/0 (Caused by NameResolutionError(\"HTTPSConnection(host='www.brvm.org', port=443): Failed to resolve 'www.brvm.org' ([Errno -3] Temporary failure in name resolution)\"))",
