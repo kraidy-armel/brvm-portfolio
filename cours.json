@@ -1,7 +1,7 @@
 {
  "_meta": {
-  "updated": "2026-12-16T04:16:11+00:00",
-  "updated_human": "16/12/2026 04:16 UTC",
+  "updated": "2026-12-16T09:05:23+00:00",
+  "updated_human": "16/12/2026 09:05 UTC",
   "count": 49,
   "diagnostic": {
    "brvm_officiel": "OK (https://www.brvm.org/fr/cours-actions/0, 48 titres)",
@@ -9,115 +9,115 @@
    "alertes_perso": "aucun seuil franchi",
    "resultat": "49 titres",
    "dates_couvertes": "2026-12-16 -> 2026-12-16",
-   "indice_composite": "483.9 (https://www.brvm.org/fr/indices/0)",
+   "indice_composite": "485.24 (https://www.brvm.org/fr/indices/0)",
    "annonces": "53 annonce(s)"
   }
  },
  "ABJC": {
   "actuel": 2800.0,
-  "veille": 2700,
+  "veille": 2800,
   "date": "2026-12-16",
   "source": "brvm.org"
  },
  "BBGC": {
   "actuel": 8050.0,
-  "veille": 8100,
+  "veille": 8050,
   "date": "2026-12-16",
   "source": "brvm.org"
  },
  "BICB": {
   "actuel": 7180.0,
-  "veille": 7320,
+  "veille": 7180,
   "date": "2026-12-16",
   "source": "brvm.org"
  },
  "BICC": {
   "actuel": 29990.0,
-  "veille": 28149,
+  "veille": 29990,
   "date": "2026-12-16",
   "source": "brvm.org"
  },
  "BNBC": {
   "actuel": 1800.0,
-  "veille": 1780,
+  "veille": 1800,
   "date": "2026-12-16",
   "source": "brvm.org"
  },
  "BOAB": {
   "actuel": 8465.0,
-  "veille": 8500,
+  "veille": 8465,
   "date": "2026-12-16",
   "source": "brvm.org"
  },
  "BOABF": {
   "actuel": 7650.0,
-  "veille": 7605,
+  "veille": 7650,
   "date": "2026-12-16",
   "source": "brvm.org"
  },
  "BOAC": {
   "actuel": 11500.0,
-  "veille": 11695,
+  "veille": 11500,
   "date": "2026-12-16",
   "source": "brvm.org"
  },
  "BOAM": {
   "actuel": 5500.0,
-  "veille": 5465,
+  "veille": 5500,
   "date": "2026-12-16",
   "source": "brvm.org"
  },
  "BOAN": {
   "actuel": 4450.0,
-  "veille": 4495,
+  "veille": 4450,
   "date": "2026-12-16",
   "source": "brvm.org"
  },
  "BOAS": {
   "actuel": 7920.0,
-  "veille": 7990,
+  "veille": 7920,
   "date": "2026-12-16",
   "source": "brvm.org"
  },
  "CABC": {
   "actuel": 2490.0,
-  "veille": 2500,
+  "veille": 2490,
   "date": "2026-12-16",
   "source": "brvm.org"
  },
  "CBIBF": {
   "actuel": 29200.0,
-  "veille": 29000,
+  "veille": 29200,
   "date": "2026-12-16",
   "source": "brvm.org"
  },
  "CFAC": {
   "actuel": 1240.0,
-  "veille": 1245,
+  "veille": 1240,
   "date": "2026-12-16",
   "source": "brvm.org"
  },
  "CIEC": {
   "actuel": 4480.0,
-  "veille": 4500,
+  "veille": 4480,
   "date": "2026-12-16",
   "source": "brvm.org"
  },
  "ECOC": {
   "actuel": 14000.0,
-  "veille": 13950,
+  "veille": 14000,
   "date": "2026-12-16",
   "source": "brvm.org"
  },
  "ETIT": {
   "actuel": 50.0,
-  "veille": 49,
+  "veille": 50,
   "date": "2026-12-16",
   "source": "brvm.org"
  },
  "FTSC": {
   "actuel": 1565.0,
-  "veille": 1505,
+  "veille": 1565,
   "date": "2026-12-16",
   "source": "brvm.org"
  },
@@ -135,37 +135,37 @@
  },
  "NSBC": {
   "actuel": 16950.0,
-  "veille": 16626,
+  "veille": 16950,
   "date": "2026-12-16",
   "source": "brvm.org"
  },
  "NTLC": {
   "actuel": 11805.0,
-  "veille": 12050,
+  "veille": 11805,
   "date": "2026-12-16",
   "source": "brvm.org"
  },
  "ONTBF": {
   "actuel": 2680.0,
-  "veille": 2800,
+  "veille": 2680,
   "date": "2026-12-16",
   "source": "brvm.org"
  },
  "ORAC": {
   "actuel": 20500.0,
-  "veille": 19895,
+  "veille": 20500,
   "date": "2026-12-16",
   "source": "brvm.org"
  },
  "ORGT": {
   "actuel": 2740.0,
-  "veille": 2755,
+  "veille": 2740,
   "date": "2026-12-16",
   "source": "brvm.org"
  },
  "PALC": {
   "actuel": 7550.0,
-  "veille": 7575,
+  "veille": 7550,
   "date": "2026-12-16",
   "source": "brvm.org"
  },
@@ -177,25 +177,25 @@
  },
  "SAFC": {
   "actuel": 2800.0,
-  "veille": 3015,
+  "veille": 2800,
   "date": "2026-12-16",
   "source": "brvm.org"
  },
  "SCRC": {
   "actuel": 1340.0,
-  "veille": 1330,
+  "veille": 1340,
   "date": "2026-12-16",
   "source": "brvm.org"
  },
  "SDCC": {
   "actuel": 11265.0,
-  "veille": 10500,
+  "veille": 11265,
   "date": "2026-12-16",
   "source": "brvm.org"
  },
  "SDSC": {
   "actuel": 2395.0,
-  "veille": 2400,
+  "veille": 2395,
   "date": "2026-12-16",
   "source": "brvm.org"
  },
@@ -213,13 +213,13 @@
  },
  "SHEC": {
   "actuel": 1985.0,
-  "veille": 1850,
+  "veille": 1985,
   "date": "2026-12-16",
   "source": "brvm.org"
  },
  "SIBC": {
   "actuel": 7400.0,
-  "veille": 7580,
+  "veille": 7400,
   "date": "2026-12-16",
   "source": "brvm.org"
  },
@@ -231,67 +231,67 @@
  },
  "SIVC": {
   "actuel": 1500.0,
-  "veille": 1550,
+  "veille": 1500,
   "date": "2026-12-16",
   "source": "brvm.org"
  },
  "SLBC": {
   "actuel": 39000.0,
-  "veille": 39446,
+  "veille": 39000,
   "date": "2026-12-16",
   "source": "brvm.org"
  },
  "SMBC": {
   "actuel": 18000.0,
-  "veille": 17651,
+  "veille": 18000,
   "date": "2026-12-16",
   "source": "brvm.org"
  },
  "SNTS": {
   "actuel": 3850.0,
-  "veille": 3925,
+  "veille": 3850,
   "date": "2026-12-16",
   "source": "brvm.org"
  },
  "SOGC": {
   "actuel": 7775.0,
-  "veille": 7780,
+  "veille": 7775,
   "date": "2026-12-16",
   "source": "brvm.org"
  },
  "SPHC": {
   "actuel": 7500.0,
-  "veille": 7550,
+  "veille": 7500,
   "date": "2026-12-16",
   "source": "brvm.org"
  },
  "STAC": {
   "actuel": 2150.0,
-  "veille": 2180,
+  "veille": 2150,
   "date": "2026-12-16",
   "source": "brvm.org"
  },
  "STBC": {
   "actuel": 20115.0,
-  "veille": 20101,
+  "veille": 20115,
   "date": "2026-12-16",
   "source": "brvm.org"
  },
  "TTLC": {
   "actuel": 2790.0,
-  "veille": 2800,
+  "veille": 2790,
   "date": "2026-12-16",
   "source": "brvm.org"
  },
  "TTLS": {
   "actuel": 3480.0,
-  "veille": 3495,
+  "veille": 3480,
   "date": "2026-12-16",
   "source": "brvm.org"
  },
  "UNLC": {
   "actuel": 45000.0,
-  "veille": 43000,
+  "veille": 45000,
   "date": "2026-12-16",
   "source": "brvm.org"
  },
@@ -1372,7 +1372,7 @@
   "derniere_notif": "2026-12-16",
   "alertes_notifiees": {},
   "_indice_prec": {
-   "composite": 483.9,
+   "composite": 485.24,
    "date": "2026-12-16",
    "source": "https://www.brvm.org/fr/indices/0"
   },
@@ -1705,6 +1705,12 @@
    {
     "date": "2026-08-03",
     "societe": "BOLLORE TRANSPORT & LOGISTICS",
+    "titre": "AFRICA GLOBAL LOGISTICS CI - Formulaire de vote par correspondance - Assemblée Générale Mixte",
+    "type": "ago"
+   },
+   {
+    "date": "2026-08-03",
+    "societe": "BOLLORE TRANSPORT & LOGISTICS",
     "titre": "AFRICA GLOBAL LOGISTICS CI : Avis de convocation - Assemblée Générale Mixte",
     "type": "ago"
    },
@@ -1712,12 +1718,6 @@
     "date": "2026-08-03",
     "societe": "BOLLORE TRANSPORT & LOGISTICS",
     "titre": "AFRICA GLOBAL LOGISTICS CI : Pouvoir - Assemblée Générale Mixte",
-    "type": "ago"
-   },
-   {
-    "date": "2026-08-03",
-    "societe": "BOLLORE TRANSPORT & LOGISTICS",
-    "titre": "AFRICA GLOBAL LOGISTICS CI - Formulaire de vote par correspondance - Assemblée Générale Mixte",
     "type": "ago"
    },
    {
@@ -1943,7 +1943,7 @@
   ]
  },
  "_indice": {
-  "composite": 483.9,
+  "composite": 485.24,
   "date": "2026-12-16",
   "source": "https://www.brvm.org/fr/indices/0"
  },
@@ -2113,6 +2113,12 @@
   {
    "date": "2026-08-03",
    "societe": "BOLLORE TRANSPORT & LOGISTICS",
+   "titre": "AFRICA GLOBAL LOGISTICS CI - Formulaire de vote par correspondance - Assemblée Générale Mixte",
+   "type": "ago"
+  },
+  {
+   "date": "2026-08-03",
+   "societe": "BOLLORE TRANSPORT & LOGISTICS",
    "titre": "AFRICA GLOBAL LOGISTICS CI : Avis de convocation - Assemblée Générale Mixte",
    "type": "ago"
   },
@@ -2120,12 +2126,6 @@
    "date": "2026-08-03",
    "societe": "BOLLORE TRANSPORT & LOGISTICS",
    "titre": "AFRICA GLOBAL LOGISTICS CI : Pouvoir - Assemblée Générale Mixte",
-   "type": "ago"
-  },
-  {
-   "date": "2026-08-03",
-   "societe": "BOLLORE TRANSPORT & LOGISTICS",
-   "titre": "AFRICA GLOBAL LOGISTICS CI - Formulaire de vote par correspondance - Assemblée Générale Mixte",
    "type": "ago"
   },
   {
