@@ -1,7 +1,7 @@
 {
  "_meta": {
-  "updated": "2026-12-18T14:05:13+00:00",
-  "updated_human": "18/12/2026 14:05 UTC",
+  "updated": "2026-12-18T14:20:19+00:00",
+  "updated_human": "18/12/2026 14:20 UTC",
   "count": 49,
   "diagnostic": {
    "brvm_officiel": "OK (https://www.brvm.org/fr/cours-actions/0, 48 titres)",
@@ -26,7 +26,7 @@
   "source": "brvm.org"
  },
  "BICB": {
-  "actuel": 7000.0,
+  "actuel": 6990.0,
   "veille": 7220,
   "date": "2026-12-18",
   "source": "brvm.org"
@@ -56,7 +56,7 @@
   "source": "brvm.org"
  },
  "BOAC": {
-  "actuel": 11000.0,
+  "actuel": 11190.0,
   "veille": 11250,
   "date": "2026-12-18",
   "source": "brvm.org"
@@ -68,7 +68,7 @@
   "source": "brvm.org"
  },
  "BOAN": {
-  "actuel": 4210.0,
+  "actuel": 4300.0,
   "veille": 4350,
   "date": "2026-12-18",
   "source": "brvm.org"
@@ -128,7 +128,7 @@
   "source": "brvm.org"
  },
  "NEIC": {
-  "actuel": 1470.0,
+  "actuel": 1545.0,
   "veille": 1585,
   "date": "2026-12-18",
   "source": "brvm.org"
@@ -152,8 +152,8 @@
   "source": "brvm.org"
  },
  "ORAC": {
-  "actuel": 20985.0,
-  "veille": 20001,
+  "actuel": 19800.0,
+  "veille": 20000,
   "date": "2026-12-18",
   "source": "brvm.org"
  },
@@ -176,7 +176,7 @@
   "source": "brvm.org"
  },
  "SAFC": {
-  "actuel": 2600.0,
+  "actuel": 2550.0,
   "veille": 2735,
   "date": "2026-12-18",
   "source": "brvm.org"
@@ -206,8 +206,8 @@
   "source": "brvm.org"
  },
  "SGBC": {
-  "actuel": 37000.0,
-  "veille": 36996,
+  "actuel": 36995.0,
+  "veille": 36995,
   "date": "2026-12-18",
   "source": "brvm.org"
  },
@@ -230,7 +230,7 @@
   "source": "brvm.org"
  },
  "SIVC": {
-  "actuel": 1400.0,
+  "actuel": 1485.0,
   "veille": 1495,
   "date": "2026-12-18",
   "source": "brvm.org"
@@ -248,7 +248,7 @@
   "source": "brvm.org"
  },
  "SNTS": {
-  "actuel": 3935.0,
+  "actuel": 3950.0,
   "veille": 3900,
   "date": "2026-12-18",
   "source": "brvm.org"
@@ -272,7 +272,7 @@
   "source": "brvm.org"
  },
  "STBC": {
-  "actuel": 20150.0,
+  "actuel": 20490.0,
   "veille": 20490,
   "date": "2026-12-18",
   "source": "brvm.org"
@@ -290,7 +290,7 @@
   "source": "brvm.org"
  },
  "UNLC": {
-  "actuel": 45000.0,
+  "actuel": 41625.0,
   "veille": 45000,
   "date": "2026-12-18",
   "source": "brvm.org"
@@ -302,8 +302,8 @@
   "source": "brvm.org"
  },
  "SGBCI": {
-  "actuel": 37000.0,
-  "veille": 36996,
+  "actuel": 36995.0,
+  "veille": 36995,
   "date": "2026-12-18",
   "source": "brvm.org"
  },
@@ -351,7 +351,7 @@
     "2026-12-15": 7180.0,
     "2026-12-16": 7220.0,
     "2026-12-17": 7220.0,
-    "2026-12-18": 7000.0
+    "2026-12-18": 6990.0
    },
    "BICC": {
     "2026-11-23": 29800.0,
@@ -461,7 +461,7 @@
     "2026-12-15": 11500.0,
     "2026-12-16": 11275.0,
     "2026-12-17": 11250.0,
-    "2026-12-18": 11000.0
+    "2026-12-18": 11190.0
    },
    "BOAM": {
     "2026-11-23": 4900.0,
@@ -505,7 +505,7 @@
     "2026-12-15": 4450.0,
     "2026-12-16": 4400.0,
     "2026-12-17": 4350.0,
-    "2026-12-18": 4210.0
+    "2026-12-18": 4300.0
    },
    "BOAS": {
     "2026-11-23": 7600.0,
@@ -725,7 +725,7 @@
     "2026-12-15": 1585.0,
     "2026-12-16": 1585.0,
     "2026-12-17": 1585.0,
-    "2026-12-18": 1470.0
+    "2026-12-18": 1545.0
    },
    "NSBC": {
     "2026-11-23": 15000.0,
@@ -813,7 +813,7 @@
     "2026-12-15": 20500.0,
     "2026-12-16": 21000.0,
     "2026-12-17": 20000.0,
-    "2026-12-18": 20985.0
+    "2026-12-18": 19800.0
    },
    "ORGT": {
     "2026-11-23": 2400.0,
@@ -901,7 +901,7 @@
     "2026-12-15": 2800.0,
     "2026-12-16": 2760.0,
     "2026-12-17": 2735.0,
-    "2026-12-18": 2600.0
+    "2026-12-18": 2550.0
    },
    "SCRC": {
     "2026-11-23": 1230.0,
@@ -1011,7 +1011,7 @@
     "2026-12-15": 37150.0,
     "2026-12-16": 37000.0,
     "2026-12-17": 36995.0,
-    "2026-12-18": 37000.0
+    "2026-12-18": 36995.0
    },
    "SHEC": {
     "2026-11-23": 1850.0,
@@ -1099,7 +1099,7 @@
     "2026-12-15": 1500.0,
     "2026-12-16": 1400.0,
     "2026-12-17": 1495.0,
-    "2026-12-18": 1400.0
+    "2026-12-18": 1485.0
    },
    "SLBC": {
     "2026-11-23": 39000.0,
@@ -1165,7 +1165,7 @@
     "2026-12-15": 3850.0,
     "2026-12-16": 3800.0,
     "2026-12-17": 3900.0,
-    "2026-12-18": 3935.0
+    "2026-12-18": 3950.0
    },
    "SOGC": {
     "2026-11-23": 7155.0,
@@ -1253,7 +1253,7 @@
     "2026-12-15": 20115.0,
     "2026-12-16": 20490.0,
     "2026-12-17": 20490.0,
-    "2026-12-18": 20150.0
+    "2026-12-18": 20490.0
    },
    "TTLC": {
     "2026-11-23": 2805.0,
@@ -1319,7 +1319,7 @@
     "2026-12-15": 45000.0,
     "2026-12-16": 45000.0,
     "2026-12-17": 45000.0,
-    "2026-12-18": 45000.0
+    "2026-12-18": 41625.0
    },
    "UNXC": {
     "2026-11-23": 1700.0,
@@ -1629,12 +1629,6 @@
    {
     "date": "2026-08-03",
     "societe": "BOLLORE TRANSPORT & LOGISTICS",
-    "titre": "AFRICA GLOBAL LOGISTICS CI - Formulaire de vote par correspondance - Assemblée Générale Mixte",
-    "type": "ago"
-   },
-   {
-    "date": "2026-08-03",
-    "societe": "BOLLORE TRANSPORT & LOGISTICS",
     "titre": "AFRICA GLOBAL LOGISTICS CI : Avis de convocation - Assemblée Générale Mixte",
     "type": "ago"
    },
@@ -1642,6 +1636,12 @@
     "date": "2026-08-03",
     "societe": "BOLLORE TRANSPORT & LOGISTICS",
     "titre": "AFRICA GLOBAL LOGISTICS CI : Pouvoir - Assemblée Générale Mixte",
+    "type": "ago"
+   },
+   {
+    "date": "2026-08-03",
+    "societe": "BOLLORE TRANSPORT & LOGISTICS",
+    "titre": "AFRICA GLOBAL LOGISTICS CI - Formulaire de vote par correspondance - Assemblée Générale Mixte",
     "type": "ago"
    },
    {
@@ -1961,12 +1961,6 @@
   {
    "date": "2026-08-03",
    "societe": "BOLLORE TRANSPORT & LOGISTICS",
-   "titre": "AFRICA GLOBAL LOGISTICS CI - Formulaire de vote par correspondance - Assemblée Générale Mixte",
-   "type": "ago"
-  },
-  {
-   "date": "2026-08-03",
-   "societe": "BOLLORE TRANSPORT & LOGISTICS",
    "titre": "AFRICA GLOBAL LOGISTICS CI : Avis de convocation - Assemblée Générale Mixte",
    "type": "ago"
   },
@@ -1974,6 +1968,12 @@
    "date": "2026-08-03",
    "societe": "BOLLORE TRANSPORT & LOGISTICS",
    "titre": "AFRICA GLOBAL LOGISTICS CI : Pouvoir - Assemblée Générale Mixte",
+   "type": "ago"
+  },
+  {
+   "date": "2026-08-03",
+   "societe": "BOLLORE TRANSPORT & LOGISTICS",
+   "titre": "AFRICA GLOBAL LOGISTICS CI - Formulaire de vote par correspondance - Assemblée Générale Mixte",
    "type": "ago"
   },
   {
