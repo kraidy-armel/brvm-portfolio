@@ -1,7 +1,7 @@
 {
  "_meta": {
-  "updated": "2026-12-18T12:50:18+00:00",
-  "updated_human": "18/12/2026 12:50 UTC",
+  "updated": "2026-12-18T13:05:14+00:00",
+  "updated_human": "18/12/2026 13:05 UTC",
   "count": 49,
   "diagnostic": {
    "brvm_officiel": "OK (https://www.brvm.org/fr/cours-actions/0, 48 titres)",
@@ -26,7 +26,7 @@
   "source": "brvm.org"
  },
  "BICB": {
-  "actuel": 7100.0,
+  "actuel": 7000.0,
   "veille": 7220,
   "date": "2026-12-18",
   "source": "brvm.org"
@@ -44,7 +44,7 @@
   "source": "brvm.org"
  },
  "BOAB": {
-  "actuel": 8200.0,
+  "actuel": 8155.0,
   "veille": 8450,
   "date": "2026-12-18",
   "source": "brvm.org"
@@ -62,13 +62,13 @@
   "source": "brvm.org"
  },
  "BOAM": {
-  "actuel": 5300.0,
+  "actuel": 5290.0,
   "veille": 5350,
   "date": "2026-12-18",
   "source": "brvm.org"
  },
  "BOAN": {
-  "actuel": 4200.0,
+  "actuel": 4205.0,
   "veille": 4350,
   "date": "2026-12-18",
   "source": "brvm.org"
@@ -110,7 +110,7 @@
   "source": "brvm.org"
  },
  "ETIT": {
-  "actuel": 48.0,
+  "actuel": 47.0,
   "veille": 48,
   "date": "2026-12-18",
   "source": "brvm.org"
@@ -146,7 +146,7 @@
   "source": "brvm.org"
  },
  "ONTBF": {
-  "actuel": 2755.0,
+  "actuel": 2760.0,
   "veille": 2580,
   "date": "2026-12-18",
   "source": "brvm.org"
@@ -182,13 +182,13 @@
   "source": "brvm.org"
  },
  "SCRC": {
-  "actuel": 1300.0,
+  "actuel": 1275.0,
   "veille": 1300,
   "date": "2026-12-18",
   "source": "brvm.org"
  },
  "SDCC": {
-  "actuel": 11265.0,
+  "actuel": 11295.0,
   "veille": 10800,
   "date": "2026-12-18",
   "source": "brvm.org"
@@ -206,8 +206,8 @@
   "source": "brvm.org"
  },
  "SGBC": {
-  "actuel": 36800.0,
-  "veille": 36996,
+  "actuel": 37135.0,
+  "veille": 36994,
   "date": "2026-12-18",
   "source": "brvm.org"
  },
@@ -260,7 +260,7 @@
   "source": "brvm.org"
  },
  "SPHC": {
-  "actuel": 7510.0,
+  "actuel": 7550.0,
   "veille": 7550,
   "date": "2026-12-18",
   "source": "brvm.org"
@@ -284,7 +284,7 @@
   "source": "brvm.org"
  },
  "TTLS": {
-  "actuel": 3470.0,
+  "actuel": 3450.0,
   "veille": 3470,
   "date": "2026-12-18",
   "source": "brvm.org"
@@ -302,8 +302,8 @@
   "source": "brvm.org"
  },
  "SGBCI": {
-  "actuel": 36800.0,
-  "veille": 36996,
+  "actuel": 37135.0,
+  "veille": 36994,
   "date": "2026-12-18",
   "source": "brvm.org"
  },
@@ -351,7 +351,7 @@
     "2026-12-15": 7180.0,
     "2026-12-16": 7220.0,
     "2026-12-17": 7220.0,
-    "2026-12-18": 7100.0
+    "2026-12-18": 7000.0
    },
    "BICC": {
     "2026-11-23": 29800.0,
@@ -417,7 +417,7 @@
     "2026-12-15": 8465.0,
     "2026-12-16": 8465.0,
     "2026-12-17": 8450.0,
-    "2026-12-18": 8200.0
+    "2026-12-18": 8155.0
    },
    "BOABF": {
     "2026-11-23": 7395.0,
@@ -483,7 +483,7 @@
     "2026-12-15": 5500.0,
     "2026-12-16": 5480.0,
     "2026-12-17": 5350.0,
-    "2026-12-18": 5300.0
+    "2026-12-18": 5290.0
    },
    "BOAN": {
     "2026-11-23": 4165.0,
@@ -505,7 +505,7 @@
     "2026-12-15": 4450.0,
     "2026-12-16": 4400.0,
     "2026-12-17": 4350.0,
-    "2026-12-18": 4200.0
+    "2026-12-18": 4205.0
    },
    "BOAS": {
     "2026-11-23": 7600.0,
@@ -659,7 +659,7 @@
     "2026-12-15": 50.0,
     "2026-12-16": 50.0,
     "2026-12-17": 48.0,
-    "2026-12-18": 48.0
+    "2026-12-18": 47.0
    },
    "FTSC": {
     "2026-11-23": 1585.0,
@@ -791,7 +791,7 @@
     "2026-12-15": 2680.0,
     "2026-12-16": 2785.0,
     "2026-12-17": 2580.0,
-    "2026-12-18": 2755.0
+    "2026-12-18": 2760.0
    },
    "ORAC": {
     "2026-11-23": 19005.0,
@@ -923,7 +923,7 @@
     "2026-12-15": 1340.0,
     "2026-12-16": 1330.0,
     "2026-12-17": 1300.0,
-    "2026-12-18": 1300.0
+    "2026-12-18": 1275.0
    },
    "SDCC": {
     "2026-11-23": 11000.0,
@@ -945,7 +945,7 @@
     "2026-12-15": 11265.0,
     "2026-12-16": 11495.0,
     "2026-12-17": 10800.0,
-    "2026-12-18": 11265.0
+    "2026-12-18": 11295.0
    },
    "SDSC": {
     "2026-11-23": 2550.0,
@@ -1011,7 +1011,7 @@
     "2026-12-15": 37150.0,
     "2026-12-16": 37000.0,
     "2026-12-17": 36995.0,
-    "2026-12-18": 36800.0
+    "2026-12-18": 37135.0
    },
    "SHEC": {
     "2026-11-23": 1850.0,
@@ -1209,7 +1209,7 @@
     "2026-12-15": 7500.0,
     "2026-12-16": 7690.0,
     "2026-12-17": 7550.0,
-    "2026-12-18": 7510.0
+    "2026-12-18": 7550.0
    },
    "STAC": {
     "2026-11-23": 2180.0,
@@ -1297,7 +1297,7 @@
     "2026-12-15": 3480.0,
     "2026-12-16": 3480.0,
     "2026-12-17": 3470.0,
-    "2026-12-18": 3470.0
+    "2026-12-18": 3450.0
    },
    "UNLC": {
     "2026-11-23": 42000.0,
@@ -1629,6 +1629,12 @@
    {
     "date": "2026-08-03",
     "societe": "BOLLORE TRANSPORT & LOGISTICS",
+    "titre": "AFRICA GLOBAL LOGISTICS CI : Avis de convocation - Assemblée Générale Mixte",
+    "type": "ago"
+   },
+   {
+    "date": "2026-08-03",
+    "societe": "BOLLORE TRANSPORT & LOGISTICS",
     "titre": "AFRICA GLOBAL LOGISTICS CI : Pouvoir - Assemblée Générale Mixte",
     "type": "ago"
    },
@@ -1636,12 +1642,6 @@
     "date": "2026-08-03",
     "societe": "BOLLORE TRANSPORT & LOGISTICS",
     "titre": "AFRICA GLOBAL LOGISTICS CI - Formulaire de vote par correspondance - Assemblée Générale Mixte",
-    "type": "ago"
-   },
-   {
-    "date": "2026-08-03",
-    "societe": "BOLLORE TRANSPORT & LOGISTICS",
-    "titre": "AFRICA GLOBAL LOGISTICS CI : Avis de convocation - Assemblée Générale Mixte",
     "type": "ago"
    },
    {
@@ -1961,6 +1961,12 @@
   {
    "date": "2026-08-03",
    "societe": "BOLLORE TRANSPORT & LOGISTICS",
+   "titre": "AFRICA GLOBAL LOGISTICS CI : Avis de convocation - Assemblée Générale Mixte",
+   "type": "ago"
+  },
+  {
+   "date": "2026-08-03",
+   "societe": "BOLLORE TRANSPORT & LOGISTICS",
    "titre": "AFRICA GLOBAL LOGISTICS CI : Pouvoir - Assemblée Générale Mixte",
    "type": "ago"
   },
@@ -1968,12 +1974,6 @@
    "date": "2026-08-03",
    "societe": "BOLLORE TRANSPORT & LOGISTICS",
    "titre": "AFRICA GLOBAL LOGISTICS CI - Formulaire de vote par correspondance - Assemblée Générale Mixte",
-   "type": "ago"
-  },
-  {
-   "date": "2026-08-03",
-   "societe": "BOLLORE TRANSPORT & LOGISTICS",
-   "titre": "AFRICA GLOBAL LOGISTICS CI : Avis de convocation - Assemblée Générale Mixte",
    "type": "ago"
   },
   {
