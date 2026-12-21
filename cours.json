@@ -1,7 +1,7 @@
 {
  "_meta": {
-  "updated": "2026-12-21T14:35:32+00:00",
-  "updated_human": "21/12/2026 14:35 UTC",
+  "updated": "2026-12-21T14:50:12+00:00",
+  "updated_human": "21/12/2026 14:50 UTC",
   "count": 49,
   "diagnostic": {
    "brvm_officiel": "OK (https://www.brvm.org/fr/cours-actions/0, 48 titres)",
@@ -14,7 +14,7 @@
   }
  },
  "ABJC": {
-  "actuel": 2745.0,
+  "actuel": 2800.0,
   "veille": 2850,
   "date": "2026-12-21",
   "source": "brvm.org"
@@ -86,8 +86,8 @@
   "source": "brvm.org"
  },
  "CBIBF": {
-  "actuel": 26000.0,
-  "veille": 27499,
+  "actuel": 27500.0,
+  "veille": 27500,
   "date": "2026-12-21",
   "source": "brvm.org"
  },
@@ -110,7 +110,7 @@
   "source": "brvm.org"
  },
  "ETIT": {
-  "actuel": 48.0,
+  "actuel": 49.0,
   "veille": 47,
   "date": "2026-12-21",
   "source": "brvm.org"
@@ -128,7 +128,7 @@
   "source": "brvm.org"
  },
  "NEIC": {
-  "actuel": 1600.0,
+  "actuel": 1695.0,
   "veille": 1700,
   "date": "2026-12-21",
   "source": "brvm.org"
@@ -152,7 +152,7 @@
   "source": "brvm.org"
  },
  "ORAC": {
-  "actuel": 20450.0,
+  "actuel": 19700.0,
   "veille": 19801,
   "date": "2026-12-21",
   "source": "brvm.org"
@@ -266,7 +266,7 @@
   "source": "brvm.org"
  },
  "STAC": {
-  "actuel": 2005.0,
+  "actuel": 2150.0,
   "veille": 2150,
   "date": "2026-12-21",
   "source": "brvm.org"
@@ -329,7 +329,7 @@
     "2026-12-16": 2980.0,
     "2026-12-17": 2850.0,
     "2026-12-18": 2850.0,
-    "2026-12-21": 2745.0
+    "2026-12-21": 2800.0
    },
    "BICB": {
     "2026-11-24": 7000.0,
@@ -571,7 +571,7 @@
     "2026-12-16": 28700.0,
     "2026-12-17": 28000.0,
     "2026-12-18": 27500.0,
-    "2026-12-21": 26000.0
+    "2026-12-21": 27500.0
    },
    "CFAC": {
     "2026-11-24": 1195.0,
@@ -659,7 +659,7 @@
     "2026-12-16": 50.0,
     "2026-12-17": 48.0,
     "2026-12-18": 47.0,
-    "2026-12-21": 48.0
+    "2026-12-21": 49.0
    },
    "FTSC": {
     "2026-11-24": 1475.0,
@@ -725,7 +725,7 @@
     "2026-12-16": 1585.0,
     "2026-12-17": 1585.0,
     "2026-12-18": 1700.0,
-    "2026-12-21": 1600.0
+    "2026-12-21": 1695.0
    },
    "NSBC": {
     "2026-11-24": 15100.0,
@@ -813,7 +813,7 @@
     "2026-12-16": 21000.0,
     "2026-12-17": 20000.0,
     "2026-12-18": 19800.0,
-    "2026-12-21": 20450.0
+    "2026-12-21": 19700.0
    },
    "ORGT": {
     "2026-11-24": 2390.0,
@@ -1231,7 +1231,7 @@
     "2026-12-16": 2230.0,
     "2026-12-17": 2230.0,
     "2026-12-18": 2150.0,
-    "2026-12-21": 2005.0
+    "2026-12-21": 2150.0
    },
    "STBC": {
     "2026-11-24": 20395.0,
@@ -1682,14 +1682,14 @@
    },
    {
     "date": "2026-06-29",
-    "societe": "LNB",
-    "titre": "LNB BN (Annule et remplace le précédent) : Avis de convocation - Assemblée Générale Ordinaire",
+    "societe": "AIR LIQUIDE CI",
+    "titre": "ERIUM CI : Pouvoir - Assemblée Générale Ordinaire",
     "type": "ago"
    },
    {
     "date": "2026-06-29",
-    "societe": "AIR LIQUIDE CI",
-    "titre": "ERIUM CI : Pouvoir - Assemblée Générale Ordinaire",
+    "societe": "LNB",
+    "titre": "LNB BN (Annule et remplace le précédent) : Avis de convocation - Assemblée Générale Ordinaire",
     "type": "ago"
    },
    {
@@ -2014,14 +2014,14 @@
   },
   {
    "date": "2026-06-29",
-   "societe": "LNB",
-   "titre": "LNB BN (Annule et remplace le précédent) : Avis de convocation - Assemblée Générale Ordinaire",
+   "societe": "AIR LIQUIDE CI",
+   "titre": "ERIUM CI : Pouvoir - Assemblée Générale Ordinaire",
    "type": "ago"
   },
   {
    "date": "2026-06-29",
-   "societe": "AIR LIQUIDE CI",
-   "titre": "ERIUM CI : Pouvoir - Assemblée Générale Ordinaire",
+   "societe": "LNB",
+   "titre": "LNB BN (Annule et remplace le précédent) : Avis de convocation - Assemblée Générale Ordinaire",
    "type": "ago"
   },
   {
