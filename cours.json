@@ -1,7 +1,7 @@
 {
  "_meta": {
-  "updated": "2026-12-21T13:50:14+00:00",
-  "updated_human": "21/12/2026 13:50 UTC",
+  "updated": "2026-12-21T14:05:32+00:00",
+  "updated_human": "21/12/2026 14:05 UTC",
   "count": 49,
   "diagnostic": {
    "brvm_officiel": "OK (https://www.brvm.org/fr/cours-actions/0, 48 titres)",
@@ -32,8 +32,8 @@
   "source": "brvm.org"
  },
  "BICC": {
-  "actuel": 28000.0,
-  "veille": 27500,
+  "actuel": 28150.0,
+  "veille": 27501,
   "date": "2026-12-21",
   "source": "brvm.org"
  },
@@ -44,7 +44,7 @@
   "source": "brvm.org"
  },
  "BOAB": {
-  "actuel": 8150.0,
+  "actuel": 8000.0,
   "veille": 8200,
   "date": "2026-12-21",
   "source": "brvm.org"
@@ -170,7 +170,7 @@
   "source": "brvm.org"
  },
  "PRSC": {
-  "actuel": 3800.0,
+  "actuel": 3655.0,
   "veille": 3845,
   "date": "2026-12-21",
   "source": "brvm.org"
@@ -236,8 +236,8 @@
   "source": "brvm.org"
  },
  "SLBC": {
-  "actuel": 39700.0,
-  "veille": 39972,
+  "actuel": 39695.0,
+  "veille": 39971,
   "date": "2026-12-21",
   "source": "brvm.org"
  },
@@ -248,7 +248,7 @@
   "source": "brvm.org"
  },
  "SNTS": {
-  "actuel": 3965.0,
+  "actuel": 3985.0,
   "veille": 4000,
   "date": "2026-12-21",
   "source": "brvm.org"
@@ -272,7 +272,7 @@
   "source": "brvm.org"
  },
  "STBC": {
-  "actuel": 20250.0,
+  "actuel": 20500.0,
   "veille": 20490,
   "date": "2026-12-21",
   "source": "brvm.org"
@@ -284,7 +284,7 @@
   "source": "brvm.org"
  },
  "TTLS": {
-  "actuel": 3445.0,
+  "actuel": 3400.0,
   "veille": 3450,
   "date": "2026-12-21",
   "source": "brvm.org"
@@ -373,7 +373,7 @@
     "2026-12-16": 28150.0,
     "2026-12-17": 26500.0,
     "2026-12-18": 27500.0,
-    "2026-12-21": 28000.0
+    "2026-12-21": 28150.0
    },
    "BNBC": {
     "2026-11-24": 1680.0,
@@ -417,7 +417,7 @@
     "2026-12-16": 8465.0,
     "2026-12-17": 8450.0,
     "2026-12-18": 8200.0,
-    "2026-12-21": 8150.0
+    "2026-12-21": 8000.0
    },
    "BOABF": {
     "2026-11-24": 7180.0,
@@ -879,7 +879,7 @@
     "2026-12-16": 3885.0,
     "2026-12-17": 3600.0,
     "2026-12-18": 3845.0,
-    "2026-12-21": 3800.0
+    "2026-12-21": 3655.0
    },
    "SAFC": {
     "2026-11-24": 2800.0,
@@ -1121,7 +1121,7 @@
     "2026-12-16": 37500.0,
     "2026-12-17": 37500.0,
     "2026-12-18": 39970.0,
-    "2026-12-21": 39700.0
+    "2026-12-21": 39695.0
    },
    "SMBC": {
     "2026-11-24": 17500.0,
@@ -1165,7 +1165,7 @@
     "2026-12-16": 3800.0,
     "2026-12-17": 3900.0,
     "2026-12-18": 4000.0,
-    "2026-12-21": 3965.0
+    "2026-12-21": 3985.0
    },
    "SOGC": {
     "2026-11-24": 7250.0,
@@ -1253,7 +1253,7 @@
     "2026-12-16": 20490.0,
     "2026-12-17": 20490.0,
     "2026-12-18": 20490.0,
-    "2026-12-21": 20250.0
+    "2026-12-21": 20500.0
    },
    "TTLC": {
     "2026-11-24": 2985.0,
@@ -1297,7 +1297,7 @@
     "2026-12-16": 3480.0,
     "2026-12-17": 3470.0,
     "2026-12-18": 3450.0,
-    "2026-12-21": 3445.0
+    "2026-12-21": 3400.0
    },
    "UNLC": {
     "2026-11-24": 42000.0,
@@ -1695,13 +1695,13 @@
    {
     "date": "2026-06-26",
     "societe": "SITAB",
-    "titre": "SITAB CI : Avis de convocation - Assemblée Générale Ordinaire",
+    "titre": "SITAB CI : Pouvoir Personne Physique - Assemblée Générale Ordinaire",
     "type": "ago"
    },
    {
     "date": "2026-06-26",
-    "societe": "SITAB",
-    "titre": "SITAB CI : Pouvoir Personne Morale - Assemblée Générale Ordinaire",
+    "societe": "AIR LIQUIDE CI",
+    "titre": "Avis de convocation - Assemblée Générale Ordinaire - ERIUM CI",
     "type": "ago"
    },
    {
@@ -2027,13 +2027,13 @@
   {
    "date": "2026-06-26",
    "societe": "SITAB",
-   "titre": "SITAB CI : Avis de convocation - Assemblée Générale Ordinaire",
+   "titre": "SITAB CI : Pouvoir Personne Physique - Assemblée Générale Ordinaire",
    "type": "ago"
   },
   {
    "date": "2026-06-26",
-   "societe": "SITAB",
-   "titre": "SITAB CI : Pouvoir Personne Morale - Assemblée Générale Ordinaire",
+   "societe": "AIR LIQUIDE CI",
+   "titre": "Avis de convocation - Assemblée Générale Ordinaire - ERIUM CI",
    "type": "ago"
   },
   {
