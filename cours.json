@@ -1,7 +1,7 @@
 {
  "_meta": {
-  "updated": "2026-12-22T14:35:15+00:00",
-  "updated_human": "22/12/2026 14:35 UTC",
+  "updated": "2026-12-22T14:50:14+00:00",
+  "updated_human": "22/12/2026 14:50 UTC",
   "count": 49,
   "diagnostic": {
    "brvm_officiel": "OK (https://www.brvm.org/fr/cours-actions/0, 48 titres)",
@@ -182,7 +182,7 @@
   "source": "brvm.org"
  },
  "SCRC": {
-  "actuel": 1325.0,
+  "actuel": 1260.0,
   "veille": 1300,
   "date": "2026-12-22",
   "source": "brvm.org"
@@ -923,7 +923,7 @@
     "2026-12-17": 1300.0,
     "2026-12-18": 1295.0,
     "2026-12-21": 1300.0,
-    "2026-12-22": 1325.0
+    "2026-12-22": 1260.0
    },
    "SDCC": {
     "2026-11-25": 10400.0,
