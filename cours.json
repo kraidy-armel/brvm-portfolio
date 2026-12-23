@@ -1,7 +1,7 @@
 {
  "_meta": {
-  "updated": "2026-12-23T09:05:15+00:00",
-  "updated_human": "23/12/2026 09:05 UTC",
+  "updated": "2026-12-23T09:20:15+00:00",
+  "updated_human": "23/12/2026 09:20 UTC",
   "count": 49,
   "diagnostic": {
    "brvm_officiel": "OK (https://www.brvm.org/fr/cours-actions/0, 48 titres)",
@@ -15,79 +15,79 @@
  },
  "ABJC": {
   "actuel": 2825.0,
-  "veille": 2800,
+  "veille": 2825,
   "date": "2026-12-23",
   "source": "brvm.org"
  },
  "BBGC": {
   "actuel": 7990.0,
-  "veille": 7950,
+  "veille": 7990,
   "date": "2026-12-23",
   "source": "brvm.org"
  },
  "BICB": {
   "actuel": 7005.0,
-  "veille": 6995,
+  "veille": 7005,
   "date": "2026-12-23",
   "source": "brvm.org"
  },
  "BICC": {
   "actuel": 27500.0,
-  "veille": 28150,
+  "veille": 27500,
   "date": "2026-12-23",
   "source": "brvm.org"
  },
  "BNBC": {
   "actuel": 1700.0,
-  "veille": 1745,
+  "veille": 1700,
   "date": "2026-12-23",
   "source": "brvm.org"
  },
  "BOAB": {
   "actuel": 8005.0,
-  "veille": 8000,
+  "veille": 8005,
   "date": "2026-12-23",
   "source": "brvm.org"
  },
  "BOABF": {
   "actuel": 7510.0,
-  "veille": 7550,
+  "veille": 7510,
   "date": "2026-12-23",
   "source": "brvm.org"
  },
  "BOAC": {
   "actuel": 11135.0,
-  "veille": 11149,
+  "veille": 11135,
   "date": "2026-12-23",
   "source": "brvm.org"
  },
  "BOAM": {
   "actuel": 5400.0,
-  "veille": 5300,
+  "veille": 5400,
   "date": "2026-12-23",
   "source": "brvm.org"
  },
  "BOAN": {
   "actuel": 4385.0,
-  "veille": 4250,
+  "veille": 4385,
   "date": "2026-12-23",
   "source": "brvm.org"
  },
  "BOAS": {
   "actuel": 7845.0,
-  "veille": 7825,
+  "veille": 7845,
   "date": "2026-12-23",
   "source": "brvm.org"
  },
  "CABC": {
   "actuel": 2380.0,
-  "veille": 2360,
+  "veille": 2380,
   "date": "2026-12-23",
   "source": "brvm.org"
  },
  "CBIBF": {
   "actuel": 27000.0,
-  "veille": 27501,
+  "veille": 27000,
   "date": "2026-12-23",
   "source": "brvm.org"
  },
@@ -105,43 +105,43 @@
  },
  "ECOC": {
   "actuel": 14450.0,
-  "veille": 13800,
+  "veille": 14450,
   "date": "2026-12-23",
   "source": "brvm.org"
  },
  "ETIT": {
   "actuel": 48.0,
-  "veille": 49,
+  "veille": 48,
   "date": "2026-12-23",
   "source": "brvm.org"
  },
  "FTSC": {
   "actuel": 1400.0,
-  "veille": 1470,
+  "veille": 1400,
   "date": "2026-12-23",
   "source": "brvm.org"
  },
  "LNBB": {
   "actuel": 3600.0,
-  "veille": 3505,
+  "veille": 3600,
   "date": "2026-12-23",
   "source": "brvm.org"
  },
  "NEIC": {
   "actuel": 1600.0,
-  "veille": 1695,
+  "veille": 1600,
   "date": "2026-12-23",
   "source": "brvm.org"
  },
  "NSBC": {
   "actuel": 16080.0,
-  "veille": 16099,
+  "veille": 16080,
   "date": "2026-12-23",
   "source": "brvm.org"
  },
  "NTLC": {
   "actuel": 11300.0,
-  "veille": 11400,
+  "veille": 11300,
   "date": "2026-12-23",
   "source": "brvm.org"
  },
@@ -153,37 +153,37 @@
  },
  "ORAC": {
   "actuel": 20100.0,
-  "veille": 19700,
+  "veille": 20100,
   "date": "2026-12-23",
   "source": "brvm.org"
  },
  "ORGT": {
   "actuel": 2600.0,
-  "veille": 2620,
+  "veille": 2600,
   "date": "2026-12-23",
   "source": "brvm.org"
  },
  "PALC": {
   "actuel": 7550.0,
-  "veille": 7500,
+  "veille": 7550,
   "date": "2026-12-23",
   "source": "brvm.org"
  },
  "PRSC": {
   "actuel": 3600.0,
-  "veille": 3655,
+  "veille": 3600,
   "date": "2026-12-23",
   "source": "brvm.org"
  },
  "SAFC": {
   "actuel": 2500.0,
-  "veille": 2550,
+  "veille": 2500,
   "date": "2026-12-23",
   "source": "brvm.org"
  },
  "SCRC": {
   "actuel": 1260.0,
-  "veille": 1300,
+  "veille": 1260,
   "date": "2026-12-23",
   "source": "brvm.org"
  },
@@ -195,7 +195,7 @@
  },
  "SDSC": {
   "actuel": 2270.0,
-  "veille": 2135,
+  "veille": 2270,
   "date": "2026-12-23",
   "source": "brvm.org"
  },
@@ -207,19 +207,19 @@
  },
  "SGBC": {
   "actuel": 37145.0,
-  "veille": 37089,
+  "veille": 37145,
   "date": "2026-12-23",
   "source": "brvm.org"
  },
  "SHEC": {
   "actuel": 1900.0,
-  "veille": 1925,
+  "veille": 1900,
   "date": "2026-12-23",
   "source": "brvm.org"
  },
  "SIBC": {
   "actuel": 7200.0,
-  "veille": 7005,
+  "veille": 7200,
   "date": "2026-12-23",
   "source": "brvm.org"
  },
@@ -237,25 +237,25 @@
  },
  "SLBC": {
   "actuel": 39000.0,
-  "veille": 39602,
+  "veille": 39000,
   "date": "2026-12-23",
   "source": "brvm.org"
  },
  "SMBC": {
   "actuel": 17650.0,
-  "veille": 17204,
+  "veille": 17650,
   "date": "2026-12-23",
   "source": "brvm.org"
  },
  "SNTS": {
   "actuel": 3995.0,
-  "veille": 3990,
+  "veille": 3995,
   "date": "2026-12-23",
   "source": "brvm.org"
  },
  "SOGC": {
   "actuel": 7545.0,
-  "veille": 7550,
+  "veille": 7545,
   "date": "2026-12-23",
   "source": "brvm.org"
  },
@@ -267,31 +267,31 @@
  },
  "STAC": {
   "actuel": 2145.0,
-  "veille": 2150,
+  "veille": 2145,
   "date": "2026-12-23",
   "source": "brvm.org"
  },
  "STBC": {
   "actuel": 20420.0,
-  "veille": 20500,
+  "veille": 20420,
   "date": "2026-12-23",
   "source": "brvm.org"
  },
  "TTLC": {
   "actuel": 2745.0,
-  "veille": 2640,
+  "veille": 2745,
   "date": "2026-12-23",
   "source": "brvm.org"
  },
  "TTLS": {
   "actuel": 3400.0,
-  "veille": 3445,
+  "veille": 3400,
   "date": "2026-12-23",
   "source": "brvm.org"
  },
  "UNLC": {
   "actuel": 44745.0,
-  "veille": 41623,
+  "veille": 44745,
   "date": "2026-12-23",
   "source": "brvm.org"
  },
@@ -303,7 +303,7 @@
  },
  "SGBCI": {
   "actuel": 37145.0,
-  "veille": 37089,
+  "veille": 37145,
   "date": "2026-12-23",
   "source": "brvm.org"
  },
@@ -1695,13 +1695,13 @@
    {
     "date": "2026-06-26",
     "societe": "SITAB",
-    "titre": "SITAB CI : Pouvoir Personne Morale - Assemblée Générale Ordinaire",
+    "titre": "SITAB CI : Avis de convocation - Assemblée Générale Ordinaire",
     "type": "ago"
    },
    {
     "date": "2026-06-26",
     "societe": "SITAB",
-    "titre": "SITAB CI : Pouvoir Personne Physique - Assemblée Générale Ordinaire",
+    "titre": "SITAB CI : Pouvoir Personne Morale - Assemblée Générale Ordinaire",
     "type": "ago"
    },
    {
@@ -2027,13 +2027,13 @@
   {
    "date": "2026-06-26",
    "societe": "SITAB",
-   "titre": "SITAB CI : Pouvoir Personne Morale - Assemblée Générale Ordinaire",
+   "titre": "SITAB CI : Avis de convocation - Assemblée Générale Ordinaire",
    "type": "ago"
   },
   {
    "date": "2026-06-26",
    "societe": "SITAB",
-   "titre": "SITAB CI : Pouvoir Personne Physique - Assemblée Générale Ordinaire",
+   "titre": "SITAB CI : Pouvoir Personne Morale - Assemblée Générale Ordinaire",
    "type": "ago"
   },
   {
