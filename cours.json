@@ -1,7 +1,7 @@
 {
  "_meta": {
-  "updated": "2026-12-29T14:05:14+00:00",
-  "updated_human": "29/12/2026 14:05 UTC",
+  "updated": "2026-12-29T14:20:15+00:00",
+  "updated_human": "29/12/2026 14:20 UTC",
   "count": 49,
   "diagnostic": {
    "brvm_officiel": "OK (https://www.brvm.org/fr/cours-actions/0, 48 titres)",
@@ -110,7 +110,7 @@
   "source": "brvm.org"
  },
  "ETIT": {
-  "actuel": 49.0,
+  "actuel": 50.0,
   "veille": 50,
   "date": "2026-12-29",
   "source": "brvm.org"
@@ -659,7 +659,7 @@
     "2026-12-24": 50.0,
     "2026-12-25": 50.0,
     "2026-12-28": 50.0,
-    "2026-12-29": 49.0
+    "2026-12-29": 50.0
    },
    "FTSC": {
     "2026-12-02": 1430.0,
