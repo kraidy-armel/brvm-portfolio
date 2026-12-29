@@ -1,7 +1,7 @@
 {
  "_meta": {
-  "updated": "2026-12-29T14:35:17+00:00",
-  "updated_human": "29/12/2026 14:35 UTC",
+  "updated": "2026-12-29T14:50:38+00:00",
+  "updated_human": "29/12/2026 14:50 UTC",
   "count": 49,
   "diagnostic": {
    "brvm_officiel": "OK (https://www.brvm.org/fr/cours-actions/0, 48 titres)",
@@ -104,8 +104,8 @@
   "source": "brvm.org"
  },
  "ECOC": {
-  "actuel": 14490.0,
-  "veille": 14494,
+  "actuel": 15000.0,
+  "veille": 14496,
   "date": "2026-12-29",
   "source": "brvm.org"
  },
@@ -122,7 +122,7 @@
   "source": "brvm.org"
  },
  "LNBB": {
-  "actuel": 3740.0,
+  "actuel": 3520.0,
   "veille": 3750,
   "date": "2026-12-29",
   "source": "brvm.org"
@@ -152,8 +152,8 @@
   "source": "brvm.org"
  },
  "ORAC": {
-  "actuel": 20395.0,
-  "veille": 20444,
+  "actuel": 21000.0,
+  "veille": 20446,
   "date": "2026-12-29",
   "source": "brvm.org"
  },
@@ -170,7 +170,7 @@
   "source": "brvm.org"
  },
  "PRSC": {
-  "actuel": 3475.0,
+  "actuel": 3650.0,
   "veille": 3410,
   "date": "2026-12-29",
   "source": "brvm.org"
@@ -254,7 +254,7 @@
   "source": "brvm.org"
  },
  "SOGC": {
-  "actuel": 8075.0,
+  "actuel": 8100.0,
   "veille": 7930,
   "date": "2026-12-29",
   "source": "brvm.org"
@@ -637,7 +637,7 @@
     "2026-12-24": 13700.0,
     "2026-12-25": 13700.0,
     "2026-12-28": 14495.0,
-    "2026-12-29": 14490.0
+    "2026-12-29": 15000.0
    },
    "ETIT": {
     "2026-12-02": 50.0,
@@ -703,7 +703,7 @@
     "2026-12-24": 3640.0,
     "2026-12-25": 3640.0,
     "2026-12-28": 3750.0,
-    "2026-12-29": 3740.0
+    "2026-12-29": 3520.0
    },
    "NEIC": {
     "2026-12-02": 1700.0,
@@ -813,7 +813,7 @@
     "2026-12-24": 20000.0,
     "2026-12-25": 20000.0,
     "2026-12-28": 20445.0,
-    "2026-12-29": 20395.0
+    "2026-12-29": 21000.0
    },
    "ORGT": {
     "2026-12-02": 2480.0,
@@ -879,7 +879,7 @@
     "2026-12-24": 3405.0,
     "2026-12-25": 3405.0,
     "2026-12-28": 3410.0,
-    "2026-12-29": 3475.0
+    "2026-12-29": 3650.0
    },
    "SAFC": {
     "2026-12-02": 3630.0,
@@ -1187,7 +1187,7 @@
     "2026-12-24": 8000.0,
     "2026-12-25": 8000.0,
     "2026-12-28": 7930.0,
-    "2026-12-29": 8075.0
+    "2026-12-29": 8100.0
    },
    "SPHC": {
     "2026-12-02": 7650.0,
@@ -1562,14 +1562,14 @@
    },
    {
     "date": "2026-12-18",
-    "societe": "SICOR",
-    "titre": "SICOR CI : Avis de convocation - Assemblée Générale Ordinaire",
+    "societe": "CROWN SIEM CI",
+    "titre": "SONOCO METAL PACKAGING SIEM CI : Avis de convocation - Assemblée Générale Ordinaire",
     "type": "ago"
    },
    {
     "date": "2026-12-18",
-    "societe": "CROWN SIEM CI",
-    "titre": "SONOCO METAL PACKAGING SIEM CI : Avis de convocation - Assemblée Générale Ordinaire",
+    "societe": "SICOR",
+    "titre": "SICOR CI : Avis de convocation - Assemblée Générale Ordinaire",
     "type": "ago"
    },
    {
@@ -1840,14 +1840,14 @@
   },
   {
    "date": "2026-12-18",
-   "societe": "SICOR",
-   "titre": "SICOR CI : Avis de convocation - Assemblée Générale Ordinaire",
+   "societe": "CROWN SIEM CI",
+   "titre": "SONOCO METAL PACKAGING SIEM CI : Avis de convocation - Assemblée Générale Ordinaire",
    "type": "ago"
   },
   {
    "date": "2026-12-18",
-   "societe": "CROWN SIEM CI",
-   "titre": "SONOCO METAL PACKAGING SIEM CI : Avis de convocation - Assemblée Générale Ordinaire",
+   "societe": "SICOR",
+   "titre": "SICOR CI : Avis de convocation - Assemblée Générale Ordinaire",
    "type": "ago"
   },
   {
