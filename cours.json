@@ -1,7 +1,7 @@
 {
  "_meta": {
-  "updated": "2026-12-31T15:05:23+00:00",
-  "updated_human": "31/12/2026 15:05 UTC",
+  "updated": "2026-12-31T15:20:11+00:00",
+  "updated_human": "31/12/2026 15:20 UTC",
   "count": 49,
   "diagnostic": {
    "brvm_officiel": "OK (https://www.brvm.org/fr/cours-actions/0, 48 titres)",
@@ -1556,14 +1556,14 @@
    },
    {
     "date": "2026-12-18",
-    "societe": "CROWN SIEM CI",
-    "titre": "SONOCO METAL PACKAGING SIEM CI : Avis de convocation - Assemblée Générale Ordinaire",
+    "societe": "SICOR",
+    "titre": "SICOR CI : Avis de convocation - Assemblée Générale Ordinaire",
     "type": "ago"
    },
    {
     "date": "2026-12-18",
-    "societe": "SICOR",
-    "titre": "SICOR CI : Avis de convocation - Assemblée Générale Ordinaire",
+    "societe": "CROWN SIEM CI",
+    "titre": "SONOCO METAL PACKAGING SIEM CI : Avis de convocation - Assemblée Générale Ordinaire",
     "type": "ago"
    },
    {
@@ -1828,14 +1828,14 @@
   },
   {
    "date": "2026-12-18",
-   "societe": "CROWN SIEM CI",
-   "titre": "SONOCO METAL PACKAGING SIEM CI : Avis de convocation - Assemblée Générale Ordinaire",
+   "societe": "SICOR",
+   "titre": "SICOR CI : Avis de convocation - Assemblée Générale Ordinaire",
    "type": "ago"
   },
   {
    "date": "2026-12-18",
-   "societe": "SICOR",
-   "titre": "SICOR CI : Avis de convocation - Assemblée Générale Ordinaire",
+   "societe": "CROWN SIEM CI",
+   "titre": "SONOCO METAL PACKAGING SIEM CI : Avis de convocation - Assemblée Générale Ordinaire",
    "type": "ago"
   },
   {
